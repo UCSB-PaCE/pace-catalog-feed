@@ -2,7 +2,7 @@
  "page": "certificate-board-certified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-board-certified-behavior-analyst",
  "page_title": "Board Certified Behavior Analyst - BCBA",
- "generated_at": "2026-11-29T11:17:17+00:00",
+ "generated_at": "2026-11-29T12:17:22+00:00",
  "certificate": {
   "code": "CE0029",
   "name": "Applied Behavior Analysis",
@@ -234,7 +234,7 @@
          "units": 5,
          "destiny_section_id": "43567252",
          "crm_id": "5049549000073581012",
-         "last_sync": "2026-11-28T18:03:17-08:00"
+         "last_sync": "2026-11-29T04:03:43-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -402,7 +402,7 @@
          "units": 1,
          "destiny_section_id": "42715100",
          "crm_id": "5049549000066782225",
-         "last_sync": "2026-11-28T18:03:27-08:00"
+         "last_sync": "2026-11-29T04:03:53-08:00"
         },
         {
          "code": "023",
@@ -420,7 +420,7 @@
          "units": 1,
          "destiny_section_id": "44278500",
          "crm_id": "5049549000084889018",
-         "last_sync": "2026-11-28T18:03:03-08:00"
+         "last_sync": "2026-11-29T04:03:27-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -659,7 +659,7 @@
          "units": 5,
          "destiny_section_id": "41892916",
          "crm_id": "5049549000066766274",
-         "last_sync": "2026-11-28T18:03:04-08:00"
+         "last_sync": "2026-11-29T04:03:27-08:00"
         },
         {
          "code": "014",
@@ -870,7 +870,7 @@
          "units": 5,
          "destiny_section_id": "41893112",
          "crm_id": "5049549000066770277",
-         "last_sync": "2026-11-28T18:03:06-08:00"
+         "last_sync": "2026-11-29T04:03:31-08:00"
         },
         {
          "code": "013",
