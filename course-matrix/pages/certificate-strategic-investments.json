@@ -2,7 +2,7 @@
  "page": "certificate-strategic-investments",
  "page_url": "https://professional.ucsb.edu/certificate-strategic-investments",
  "page_title": "Strategic Investments",
- "generated_at": "2026-11-30T03:17:16+00:00",
+ "generated_at": "2026-11-30T04:17:18+00:00",
  "certificate": {
   "code": "CE0030",
   "name": "Strategic Investments",
@@ -393,7 +393,7 @@
          "units": 5,
          "destiny_section_id": "44560600",
          "crm_id": "5049549000090454015",
-         "last_sync": "2026-11-29T10:03:42-08:00"
+         "last_sync": "2026-11-29T20:04:03-08:00"
         },
         {
          "code": "535",
@@ -411,7 +411,7 @@
          "units": 5,
          "destiny_section_id": "44560516",
          "crm_id": "5049549000090486012",
-         "last_sync": "2026-11-29T12:02:39-08:00"
+         "last_sync": "2026-11-29T20:04:05-08:00"
         },
         {
          "code": "536",
@@ -1157,7 +1157,7 @@
          "units": 1,
          "destiny_section_id": "45064255",
          "crm_id": "5049549000100607005",
-         "last_sync": "2026-11-29T10:03:21-08:00"
+         "last_sync": "2026-11-29T20:03:42-08:00"
         }
        ],
        "hidden_sections": 0,
