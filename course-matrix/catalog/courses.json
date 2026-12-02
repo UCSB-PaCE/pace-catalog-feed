@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:17:16+00:00",
+ "generated_at": "2026-12-02T22:17:21+00:00",
  "courses": [
   {
    "code": "ECON X422A",
@@ -1707,8 +1707,8 @@
    "name": "Juvenile Law for Paralegals",
    "destiny_course_id": "26721372",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=26721372",
-   "min_units": null,
-   "max_units": null,
+   "min_units": 3,
+   "max_units": 3,
    "on_site": true
   },
   {
