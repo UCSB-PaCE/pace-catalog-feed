@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T00:17:21+00:00",
+ "generated_at": "2026-12-02T01:17:18+00:00",
  "window": {
   "Fall": "Fall 2026",
   "Winter": "Winter 2027",
@@ -1157,7 +1157,7 @@
    "units": 4,
    "destiny_section_id": "43565985",
    "crm_id": "5049549000073552015",
-   "last_sync": "2026-12-01T13:31:45-08:00",
+   "last_sync": "2026-12-01T16:33:38-08:00",
    "course_number": "ED X370.2",
    "term": "Winter 2027",
    "course_destiny_id": "24996820"
@@ -9572,13 +9572,13 @@
    "enroll_start": null,
    "enroll_end": "2027-01-20T23:59:00-08:00",
    "capacity": 70,
-   "enrolled": 1,
+   "enrolled": 2,
    "crm_availability": "Available",
-   "seats_left": 69,
+   "seats_left": 68,
    "units": 1,
    "destiny_section_id": "45062781",
    "crm_id": "5049549000100429019",
-   "last_sync": "2026-12-01T14:03:36-08:00",
+   "last_sync": "2026-12-01T16:33:00-08:00",
    "course_number": "ECON X499.3",
    "term": "Winter 2027",
    "course_destiny_id": "32485927"
@@ -9593,13 +9593,13 @@
    "enroll_start": null,
    "enroll_end": "2027-01-12T23:59:00-08:00",
    "capacity": 35,
-   "enrolled": 2,
+   "enrolled": 3,
    "crm_availability": "Available",
-   "seats_left": 33,
+   "seats_left": 32,
    "units": 2,
    "destiny_section_id": "45063558",
    "crm_id": "5049549000100587007",
-   "last_sync": "2026-12-01T14:03:36-08:00",
+   "last_sync": "2026-12-01T16:33:02-08:00",
    "course_number": "ECON X499.4",
    "term": "Winter 2027",
    "course_destiny_id": "32501511"
@@ -9624,6 +9624,27 @@
    "course_number": "ECON X499.19",
    "term": "Winter 2027",
    "course_destiny_id": "34105208"
+  },
+  {
+   "code": "108",
+   "modality": "Online (self-paced)",
+   "instruction_method": "Online Asynchronous",
+   "state": "open",
+   "start": "2027-01-06",
+   "end": "2027-03-12",
+   "enroll_start": null,
+   "enroll_end": "2027-01-13T23:59:00-08:00",
+   "capacity": 40,
+   "enrolled": 0,
+   "crm_availability": "Available",
+   "seats_left": 40,
+   "units": 4,
+   "destiny_section_id": "45101436",
+   "crm_id": "5049549000101940080",
+   "last_sync": "2026-12-01T16:46:37-08:00",
+   "course_number": "ED X370.2",
+   "term": "Winter 2027",
+   "course_destiny_id": "24996820"
   }
  ]
 }
