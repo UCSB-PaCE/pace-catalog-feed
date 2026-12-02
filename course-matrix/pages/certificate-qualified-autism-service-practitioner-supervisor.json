@@ -2,7 +2,7 @@
  "page": "certificate-qualified-autism-service-practitioner-supervisor",
  "page_url": "https://professional.ucsb.edu/certificate-qualified-autism-service-practitioner-supervisor",
  "page_title": "Qualified Autism Service Practitioner-Supervisor - QASP-S",
- "generated_at": "2026-12-02T07:17:17+00:00",
+ "generated_at": "2026-12-02T08:17:17+00:00",
  "certificate": {
   "code": "CE0057",
   "name": "International Qualified Autism Specialist",
@@ -433,13 +433,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 40,
-         "enrolled": 7,
+         "enrolled": 8,
          "crm_availability": "Available",
-         "seats_left": 33,
+         "seats_left": 32,
          "units": 5,
          "destiny_section_id": "44722367",
          "crm_id": "5049549000090709177",
-         "last_sync": "2026-12-01T18:03:28-08:00"
+         "last_sync": "2026-12-01T23:19:04-08:00"
         }
        ],
        "hidden_sections": 0,
