@@ -2,7 +2,7 @@
  "page": "certificate-paralegal-studies",
  "page_url": "https://professional.ucsb.edu/certificate-paralegal-studies",
  "page_title": "Paralegal Studies",
- "generated_at": "2026-12-02T23:17:20+00:00",
+ "generated_at": "2026-12-03T00:17:19+00:00",
  "certificate": {
   "code": "LA00",
   "name": "Paralegal Studies",
@@ -257,13 +257,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-10T23:59:00-08:00",
          "capacity": 40,
-         "enrolled": 2,
+         "enrolled": 3,
          "crm_availability": "Available",
-         "seats_left": 38,
+         "seats_left": 37,
          "units": 4,
          "destiny_section_id": "44169944",
          "crm_id": "5049549000081793007",
-         "last_sync": "2026-12-02T10:03:47-08:00"
+         "last_sync": "2026-12-02T15:30:38-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1264,13 +1264,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-10T23:59:00-08:00",
          "capacity": 30,
-         "enrolled": 5,
+         "enrolled": 6,
          "crm_availability": "Available",
-         "seats_left": 25,
+         "seats_left": 24,
          "units": 3,
          "destiny_section_id": "44163451",
          "crm_id": "5049549000081552006",
-         "last_sync": "2026-12-02T14:03:21-08:00"
+         "last_sync": "2026-12-02T15:30:44-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1424,7 +1424,7 @@
          "units": 3,
          "destiny_section_id": "44311286",
          "crm_id": "5049549000085728002",
-         "last_sync": "2026-12-02T06:04:08-08:00"
+         "last_sync": "2026-12-02T16:03:37-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1636,13 +1636,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-10T23:59:00-08:00",
          "capacity": 30,
-         "enrolled": 3,
+         "enrolled": 4,
          "crm_availability": "Available",
-         "seats_left": 27,
+         "seats_left": 26,
          "units": 3,
          "destiny_section_id": "44170115",
          "crm_id": "5049549000081784011",
-         "last_sync": "2026-12-02T14:03:23-08:00"
+         "last_sync": "2026-12-02T15:30:41-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1913,7 +1913,7 @@
          "units": 3,
          "destiny_section_id": "44312583",
          "crm_id": "5049549000085838003",
-         "last_sync": "2026-12-02T06:04:08-08:00"
+         "last_sync": "2026-12-02T16:03:38-08:00"
         }
        ],
        "hidden_sections": 0,
