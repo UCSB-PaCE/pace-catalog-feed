@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-03T00:17:19+00:00",
+ "generated_at": "2026-12-03T01:17:17+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -1095,13 +1095,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 40,
-         "enrolled": 7,
+         "enrolled": 8,
          "crm_availability": "Available",
-         "seats_left": 33,
+         "seats_left": 32,
          "units": 4,
          "destiny_section_id": "43566587",
          "crm_id": "5049549000073575017",
-         "last_sync": "2026-12-02T13:03:44-08:00"
+         "last_sync": "2026-12-02T16:57:06-08:00"
         },
         {
          "code": "049",
