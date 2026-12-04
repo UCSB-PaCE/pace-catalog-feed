@@ -2,11 +2,11 @@
  "page": "global-marketing",
  "page_url": "https://professional.ucsb.edu/global-marketing",
  "page_title": "Global Marketing",
- "generated_at": "2026-12-04T19:17:19+00:00",
+ "generated_at": "2026-12-04T20:17:18+00:00",
  "certificate": {
   "code": "CE0067",
   "name": "Global Marketing",
-  "synced": "2026-12-03T00:03:57-08:00",
+  "synced": "2026-12-04T12:03:14-08:00",
   "all": [
    "CE0067"
   ]
@@ -110,7 +110,7 @@
          "units": 4,
          "destiny_section_id": "44148492",
          "crm_id": "5049549000081136007",
-         "last_sync": "2026-12-04T02:03:39-08:00"
+         "last_sync": "2026-12-04T12:03:11-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -139,7 +139,7 @@
          "units": 4,
          "destiny_section_id": "44226302",
          "crm_id": "5049549000083636005",
-         "last_sync": "2026-12-04T04:03:48-08:00"
+         "last_sync": "2026-12-04T12:03:52-08:00"
         }
        ],
        "hidden_sections": 0,

@@ -2,7 +2,7 @@
  "page": "certificate-business-administration",
  "page_url": "https://professional.ucsb.edu/certificate-business-administration",
  "page_title": "Business Administration and Management",
- "generated_at": "2026-12-04T19:17:19+00:00",
+ "generated_at": "2026-12-04T20:17:18+00:00",
  "certificate": {
   "code": "CE0055",
   "name": "Business Administration and Management",
@@ -483,7 +483,7 @@
          "units": 4,
          "destiny_section_id": "44228058",
          "crm_id": "5049549000083626008",
-         "last_sync": "2026-12-04T02:04:20-08:00"
+         "last_sync": "2026-12-04T12:03:44-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1504,7 +1504,7 @@
          "units": 4,
          "destiny_section_id": "43367197",
          "crm_id": "5049549000068040078",
-         "last_sync": "2026-12-04T02:03:37-08:00"
+         "last_sync": "2026-12-04T12:03:09-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -2292,7 +2292,7 @@
          "units": 4,
          "destiny_section_id": "44148492",
          "crm_id": "5049549000081136007",
-         "last_sync": "2026-12-04T02:03:39-08:00"
+         "last_sync": "2026-12-04T12:03:11-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -2321,7 +2321,7 @@
          "units": 4,
          "destiny_section_id": "44226302",
          "crm_id": "5049549000083636005",
-         "last_sync": "2026-12-04T04:03:48-08:00"
+         "last_sync": "2026-12-04T12:03:52-08:00"
         }
        ],
        "hidden_sections": 0,
