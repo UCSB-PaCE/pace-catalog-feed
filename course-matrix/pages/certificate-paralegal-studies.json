@@ -2,7 +2,7 @@
  "page": "certificate-paralegal-studies",
  "page_url": "https://professional.ucsb.edu/certificate-paralegal-studies",
  "page_title": "Paralegal Studies",
- "generated_at": "2026-12-04T09:17:19+00:00",
+ "generated_at": "2026-12-04T10:17:17+00:00",
  "certificate": {
   "code": "LA00",
   "name": "Paralegal Studies",
@@ -173,7 +173,7 @@
          "units": 2,
          "destiny_section_id": "44158627",
          "crm_id": "5049549000081327007",
-         "last_sync": "2026-12-03T16:03:21-08:00"
+         "last_sync": "2026-12-04T02:03:23-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -595,7 +595,7 @@
          "units": 3,
          "destiny_section_id": "43389731",
          "crm_id": "5049549000068306123",
-         "last_sync": "2026-12-03T16:03:24-08:00"
+         "last_sync": "2026-12-04T02:03:26-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -743,7 +743,7 @@
          "units": 1,
          "destiny_section_id": "44233330",
          "crm_id": "5049549000083586026",
-         "last_sync": "2026-12-03T16:03:55-08:00"
+         "last_sync": "2026-12-04T02:04:12-08:00"
         }
        ],
        "hidden_sections": 0,
