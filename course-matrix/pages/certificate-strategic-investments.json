@@ -2,7 +2,7 @@
  "page": "certificate-strategic-investments",
  "page_url": "https://professional.ucsb.edu/certificate-strategic-investments",
  "page_title": "Strategic Investments",
- "generated_at": "2026-12-04T20:17:18+00:00",
+ "generated_at": "2026-12-04T21:17:16+00:00",
  "certificate": {
   "code": "CE0030",
   "name": "Strategic Investments",
@@ -256,13 +256,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-20T23:59:00-08:00",
          "capacity": 70,
-         "enrolled": 4,
+         "enrolled": 5,
          "crm_availability": "Available",
-         "seats_left": 66,
+         "seats_left": 65,
          "units": 1,
          "destiny_section_id": "45062781",
          "crm_id": "5049549000100429019",
-         "last_sync": "2026-12-04T04:04:17-08:00"
+         "last_sync": "2026-12-04T13:10:06-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -326,13 +326,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-12T23:59:00-08:00",
          "capacity": 35,
-         "enrolled": 4,
+         "enrolled": 5,
          "crm_availability": "Available",
-         "seats_left": 31,
+         "seats_left": 30,
          "units": 2,
          "destiny_section_id": "45063558",
          "crm_id": "5049549000100587007",
-         "last_sync": "2026-12-04T04:04:18-08:00"
+         "last_sync": "2026-12-04T13:10:08-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -535,13 +535,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-20T23:59:00-08:00",
          "capacity": 70,
-         "enrolled": 4,
+         "enrolled": 5,
          "crm_availability": "Available",
-         "seats_left": 66,
+         "seats_left": 65,
          "units": 1,
          "destiny_section_id": "45062781",
          "crm_id": "5049549000100429019",
-         "last_sync": "2026-12-04T04:04:17-08:00"
+         "last_sync": "2026-12-04T13:10:06-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -621,13 +621,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-12T23:59:00-08:00",
          "capacity": 35,
-         "enrolled": 4,
+         "enrolled": 5,
          "crm_availability": "Available",
-         "seats_left": 31,
+         "seats_left": 30,
          "units": 2,
          "destiny_section_id": "45063558",
          "crm_id": "5049549000100587007",
-         "last_sync": "2026-12-04T04:04:18-08:00"
+         "last_sync": "2026-12-04T13:10:08-08:00"
         }
        ],
        "hidden_sections": 0,
