@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-07T09:17:16+00:00",
+ "generated_at": "2026-12-07T10:17:23+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -296,7 +296,7 @@
          "units": 4,
          "destiny_section_id": "43579797",
          "crm_id": "5049549000073828007",
-         "last_sync": "2026-12-06T16:03:23-08:00"
+         "last_sync": "2026-12-07T02:03:38-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -418,7 +418,7 @@
          "units": 4,
          "destiny_section_id": "42716512",
          "crm_id": "5049549000066766035",
-         "last_sync": "2026-12-06T16:03:45-08:00"
+         "last_sync": "2026-12-07T02:04:03-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -777,19 +777,19 @@
          "code": "105",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "full",
+         "state": "waitlist",
          "start": "2027-01-06",
          "end": "2027-03-12",
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 40,
          "enrolled": 40,
-         "crm_availability": "Available",
+         "crm_availability": "Waitlist",
          "seats_left": 0,
          "units": 4,
          "destiny_section_id": "43565985",
          "crm_id": "5049549000073552015",
-         "last_sync": "2026-12-06T16:03:50-08:00"
+         "last_sync": "2026-12-07T02:04:09-08:00"
         },
         {
          "code": "108",
@@ -1156,7 +1156,7 @@
          "units": 4,
          "destiny_section_id": "44165032",
          "crm_id": "5049549000081560005",
-         "last_sync": "2026-12-06T16:03:22-08:00"
+         "last_sync": "2026-12-07T02:03:37-08:00"
         },
         {
          "code": "052",
@@ -1255,7 +1255,7 @@
          "units": 4,
          "destiny_section_id": "44390028",
          "crm_id": "5049549000088121001",
-         "last_sync": "2026-12-06T16:03:15-08:00"
+         "last_sync": "2026-12-07T02:03:31-08:00"
         },
         {
          "code": "065",
@@ -1402,7 +1402,7 @@
          "units": 4,
          "destiny_section_id": "42715807",
          "crm_id": "5049549000066789054",
-         "last_sync": "2026-12-06T16:03:11-08:00"
+         "last_sync": "2026-12-07T02:03:27-08:00"
         }
        ],
        "hidden_sections": 0,
