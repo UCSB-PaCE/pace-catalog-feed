@@ -2,7 +2,7 @@
  "page": "certificate-business-administration",
  "page_url": "https://professional.ucsb.edu/certificate-business-administration",
  "page_title": "Business Administration and Management",
- "generated_at": "2026-12-08T21:17:18+00:00",
+ "generated_at": "2026-12-08T22:17:20+00:00",
  "certificate": {
   "code": "CE0055",
   "name": "Business Administration and Management",
@@ -279,7 +279,7 @@
          "units": 4,
          "destiny_section_id": "44268182",
          "crm_id": "5049549000084874001",
-         "last_sync": "2026-12-08T06:03:37-08:00"
+         "last_sync": "2026-12-08T14:03:52-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -483,7 +483,7 @@
          "units": 4,
          "destiny_section_id": "44228058",
          "crm_id": "5049549000083626008",
-         "last_sync": "2026-12-08T04:04:10-08:00"
+         "last_sync": "2026-12-08T14:03:23-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -570,7 +570,7 @@
          "units": 4,
          "destiny_section_id": "43476511",
          "crm_id": "5049549000071850012",
-         "last_sync": "2026-12-08T06:03:31-08:00"
+         "last_sync": "2026-12-08T14:03:49-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1796,7 +1796,7 @@
          "units": 4,
          "destiny_section_id": "44227133",
          "crm_id": "5049549000083687010",
-         "last_sync": "2026-12-08T06:03:35-08:00"
+         "last_sync": "2026-12-08T14:03:51-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -2286,13 +2286,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 24,
-         "enrolled": 3,
+         "enrolled": 2,
          "crm_availability": "Available",
-         "seats_left": 21,
+         "seats_left": 22,
          "units": 4,
          "destiny_section_id": "44148492",
          "crm_id": "5049549000081136007",
-         "last_sync": "2026-12-08T12:03:38-08:00"
+         "last_sync": "2026-12-08T13:17:32-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -2321,7 +2321,7 @@
          "units": 4,
          "destiny_section_id": "44226302",
          "crm_id": "5049549000083636005",
-         "last_sync": "2026-12-08T04:04:22-08:00"
+         "last_sync": "2026-12-08T14:03:34-08:00"
         }
        ],
        "hidden_sections": 0,
