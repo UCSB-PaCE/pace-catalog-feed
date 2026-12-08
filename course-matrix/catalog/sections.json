@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:17:21+00:00",
+ "generated_at": "2026-12-08T19:17:16+00:00",
  "window": {
   "Fall": "Fall 2026",
   "Winter": "Winter 2027",
@@ -1052,7 +1052,7 @@
    "units": 4,
    "destiny_section_id": "43565815",
    "crm_id": "5049549000073516015",
-   "last_sync": "2026-12-08T08:04:11-08:00",
+   "last_sync": "2026-12-08T10:47:22-08:00",
    "course_number": "ED X370.2",
    "term": "Winter 2027",
    "course_destiny_id": "24996820"
@@ -1220,7 +1220,7 @@
    "units": 4,
    "destiny_section_id": "43566107",
    "crm_id": "5049549000073572023",
-   "last_sync": "2026-12-08T02:04:05-08:00",
+   "last_sync": "2026-12-08T10:47:38-08:00",
    "course_number": "ED X370.13",
    "term": "Winter 2027",
    "course_destiny_id": "28459414"
@@ -1892,7 +1892,7 @@
    "units": 5,
    "destiny_section_id": "43653299",
    "crm_id": "5049549000075478013",
-   "last_sync": "2026-12-08T10:16:46-08:00",
+   "last_sync": "2026-12-08T10:47:14-08:00",
    "course_number": "ED X365.5B",
    "term": "Winter 2027",
    "course_destiny_id": "43652324"
@@ -9635,13 +9635,13 @@
    "enroll_start": null,
    "enroll_end": "2027-01-13T23:59:00-08:00",
    "capacity": 40,
-   "enrolled": 13,
+   "enrolled": 14,
    "crm_availability": "Available",
-   "seats_left": 27,
+   "seats_left": 26,
    "units": 4,
    "destiny_section_id": "45101436",
    "crm_id": "5049549000101940080",
-   "last_sync": "2026-12-08T08:04:11-08:00",
+   "last_sync": "2026-12-08T10:26:36-08:00",
    "course_number": "ED X370.2",
    "term": "Winter 2027",
    "course_destiny_id": "24996820"
