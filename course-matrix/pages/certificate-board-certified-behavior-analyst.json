@@ -2,7 +2,7 @@
  "page": "certificate-board-certified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-board-certified-behavior-analyst",
  "page_title": "Board Certified Behavior Analyst - BCBA",
- "generated_at": "2026-12-09T21:17:17+00:00",
+ "generated_at": "2026-12-09T22:17:18+00:00",
  "certificate": {
   "code": "CE0029",
   "name": "Applied Behavior Analysis",
@@ -126,7 +126,7 @@
          "units": 5,
          "destiny_section_id": "44163901",
          "crm_id": "5049549000081516005",
-         "last_sync": "2026-12-09T04:04:27-08:00"
+         "last_sync": "2026-12-09T14:03:36-08:00"
         },
         {
          "code": "016",
@@ -234,7 +234,7 @@
          "units": 5,
          "destiny_section_id": "43567252",
          "crm_id": "5049549000073581012",
-         "last_sync": "2026-12-09T04:04:31-08:00"
+         "last_sync": "2026-12-09T14:03:40-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -312,7 +312,7 @@
          "units": 5,
          "destiny_section_id": "43577415",
          "crm_id": "5049549000073838010",
-         "last_sync": "2026-12-09T04:04:02-08:00"
+         "last_sync": "2026-12-09T14:03:10-08:00"
         },
         {
          "code": "016",
@@ -497,7 +497,7 @@
          "units": 1,
          "destiny_section_id": "43579014",
          "crm_id": "5049549000073940012",
-         "last_sync": "2026-12-09T04:04:17-08:00"
+         "last_sync": "2026-12-09T14:03:27-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -526,7 +526,7 @@
          "units": 1,
          "destiny_section_id": "44164216",
          "crm_id": "5049549000081513007",
-         "last_sync": "2026-12-09T04:04:21-08:00"
+         "last_sync": "2026-12-09T14:03:31-08:00"
         },
         {
          "code": "022",
@@ -544,7 +544,7 @@
          "units": 1,
          "destiny_section_id": "44164336",
          "crm_id": "5049549000081570007",
-         "last_sync": "2026-12-09T04:04:29-08:00"
+         "last_sync": "2026-12-09T14:03:38-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -760,19 +760,19 @@
          "code": "002",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "full",
+         "state": "open",
          "start": "2027-01-06",
          "end": "2027-03-12",
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 40,
-         "enrolled": 40,
+         "enrolled": 39,
          "crm_availability": "Available",
-         "seats_left": 0,
+         "seats_left": 1,
          "units": 5,
          "destiny_section_id": "43653512",
          "crm_id": "5049549000075472009",
-         "last_sync": "2026-12-09T04:04:28-08:00"
+         "last_sync": "2026-12-09T13:38:36-08:00"
         },
         {
          "code": "001",
