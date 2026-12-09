@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:17:21+00:00",
+ "generated_at": "2026-12-09T00:17:16+00:00",
  "courses": [
   {
    "code": "ECON X422A",
@@ -794,6 +794,15 @@
    "on_site": true
   },
   {
+   "code": "ED X350C.1",
+   "name": "School Counselors and Student Mental Health",
+   "destiny_course_id": "39101075",
+   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=39101075",
+   "min_units": 1.5,
+   "max_units": 1.5,
+   "on_site": false
+  },
+  {
    "code": "LAW X410",
    "name": "Environmental Law",
    "destiny_course_id": "36101401",
@@ -827,6 +836,15 @@
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576539",
    "min_units": 4,
    "max_units": 4,
+   "on_site": false
+  },
+  {
+   "code": "ED X350B",
+   "name": "Data-informed Mental Health Supports",
+   "destiny_course_id": "37276334",
+   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=37276334",
+   "min_units": null,
+   "max_units": null,
    "on_site": false
   },
   {
@@ -864,6 +882,15 @@
    "min_units": 1,
    "max_units": 1,
    "on_site": true
+  },
+  {
+   "code": "ED X350A",
+   "name": "Building Effective School-Based Mental Health Systems within a MTSS Framework",
+   "destiny_course_id": "37276253",
+   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=37276253",
+   "min_units": 1.5,
+   "max_units": 1.5,
+   "on_site": false
   },
   {
    "code": "LAW X417.4",

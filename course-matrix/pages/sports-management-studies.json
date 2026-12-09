@@ -2,7 +2,7 @@
  "page": "sports-management-studies",
  "page_url": "https://professional.ucsb.edu/sports-management-studies",
  "page_title": "Sports Management Studies",
- "generated_at": "2026-12-08T23:17:21+00:00",
+ "generated_at": "2026-12-09T00:17:16+00:00",
  "certificate": {
   "code": "CE0088",
   "name": "Sports Management Studies: Essentials",
@@ -429,13 +429,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 28,
-         "enrolled": 0,
+         "enrolled": 1,
          "crm_availability": "Available",
-         "seats_left": 28,
+         "seats_left": 27,
          "units": 4,
          "destiny_section_id": "44151809",
          "crm_id": "5049549000081204006",
-         "last_sync": "2026-12-08T14:03:23-08:00"
+         "last_sync": "2026-12-08T15:56:03-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -499,7 +499,7 @@
          "units": 4,
          "destiny_section_id": "43370537",
          "crm_id": "5049549000068037149",
-         "last_sync": "2026-12-08T08:03:28-08:00"
+         "last_sync": "2026-12-08T16:03:51-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -975,13 +975,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 28,
-         "enrolled": 0,
+         "enrolled": 1,
          "crm_availability": "Available",
-         "seats_left": 28,
+         "seats_left": 27,
          "units": 4,
          "destiny_section_id": "44151809",
          "crm_id": "5049549000081204006",
-         "last_sync": "2026-12-08T14:03:23-08:00"
+         "last_sync": "2026-12-08T15:56:03-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1045,7 +1045,7 @@
          "units": 4,
          "destiny_section_id": "43370537",
          "crm_id": "5049549000068037149",
-         "last_sync": "2026-12-08T08:03:28-08:00"
+         "last_sync": "2026-12-08T16:03:51-08:00"
         }
        ],
        "hidden_sections": 0,
