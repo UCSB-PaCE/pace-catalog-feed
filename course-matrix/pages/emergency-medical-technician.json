@@ -2,11 +2,11 @@
  "page": "emergency-medical-technician",
  "page_url": "https://professional.ucsb.edu/emergency-medical-technician",
  "page_title": "Emergency Medical Technician",
- "generated_at": "2026-12-09T01:17:16+00:00",
+ "generated_at": "2026-12-09T02:17:18+00:00",
  "certificate": {
   "code": "CE0059",
   "name": "Emergency Medical Technician",
-  "synced": "2026-12-07T06:04:54-08:00",
+  "synced": "2026-12-08T18:03:47-08:00",
   "all": [
    "CE0059"
   ]
@@ -220,7 +220,7 @@
          "units": null,
          "destiny_section_id": "44342284",
          "crm_id": "5049549000086349016",
-         "last_sync": "2026-12-08T09:18:47-08:00"
+         "last_sync": "2026-12-08T18:03:39-08:00"
         }
        ],
        "hidden_sections": 0,
