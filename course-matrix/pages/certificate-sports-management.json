@@ -2,7 +2,7 @@
  "page": "certificate-sports-management",
  "page_url": "https://professional.ucsb.edu/certificate-sports-management",
  "page_title": "Sports Management",
- "generated_at": "2026-12-09T06:17:16+00:00",
+ "generated_at": "2026-12-09T07:17:19+00:00",
  "certificate": {
   "code": "CE0090",
   "name": "Sports Management",
@@ -303,13 +303,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-12T23:59:00-08:00",
          "capacity": 28,
-         "enrolled": 1,
+         "enrolled": 2,
          "crm_availability": "Available",
-         "seats_left": 27,
+         "seats_left": 26,
          "units": 4,
          "destiny_section_id": "44161586",
          "crm_id": "5049549000081512004",
-         "last_sync": "2026-12-08T18:03:13-08:00"
+         "last_sync": "2026-12-08T22:20:02-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -391,13 +391,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 28,
-         "enrolled": 1,
+         "enrolled": 2,
          "crm_availability": "Available",
-         "seats_left": 27,
+         "seats_left": 26,
          "units": 4,
          "destiny_section_id": "44151809",
          "crm_id": "5049549000081204006",
-         "last_sync": "2026-12-08T15:56:03-08:00"
+         "last_sync": "2026-12-08T22:20:04-08:00"
         }
        ],
        "hidden_sections": 0,
