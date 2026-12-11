@@ -2,7 +2,7 @@
  "page": "certificate-paralegal-studies",
  "page_url": "https://professional.ucsb.edu/certificate-paralegal-studies",
  "page_title": "Paralegal Studies",
- "generated_at": "2026-12-11T22:17:20+00:00",
+ "generated_at": "2026-12-11T23:17:19+00:00",
  "certificate": {
   "code": "LA00",
   "name": "Paralegal Studies",
@@ -506,13 +506,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-10T23:59:00-08:00",
          "capacity": 40,
-         "enrolled": 3,
+         "enrolled": 4,
          "crm_availability": "Available",
-         "seats_left": 37,
+         "seats_left": 36,
          "units": 3,
          "destiny_section_id": "44170437",
          "crm_id": "5049549000081793009",
-         "last_sync": "2026-12-11T10:03:18-08:00"
+         "last_sync": "2026-12-11T14:55:18-08:00"
         }
        ],
        "hidden_sections": 0,
