@@ -2,18 +2,18 @@
  "page": "certificate-professional-accounting",
  "page_url": "https://professional.ucsb.edu/certificate-professional-accounting",
  "page_title": "Professional Accounting",
- "generated_at": "2026-12-12T07:17:20+00:00",
+ "generated_at": "2026-12-12T08:17:16+00:00",
  "certificate": {
   "code": "CE0079",
   "name": "Professional Accounting",
-  "synced": "2026-12-10T12:03:15-08:00",
+  "synced": "2026-12-12T00:03:41-08:00",
   "all": [
    "CE0079"
   ]
  },
  "issues": [],
  "window": {
-  "Fall": "Fall 2026",
+  "Fall": "Fall 2027",
   "Winter": "Winter 2027",
   "Spring": "Spring 2027",
   "Summer": "Summer 2027"
@@ -57,33 +57,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
-       "label": "Online",
+       "state": "open",
+       "label": "Online (self-paced)",
        "modalities": [
-        "Online"
+        "Online (self-paced)"
        ],
        "sections": [
         {
-         "code": "020",
-         "modality": "Online",
-         "instruction_method": "Online",
-         "state": "enrollment_closed",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-09-30T16:59:00-07:00",
+         "code": "023",
+         "modality": "Online (self-paced)",
+         "instruction_method": "Online Asynchronous",
+         "state": "open",
+         "start": "2027-09-23",
+         "end": "2027-12-10",
+         "enroll_start": null,
+         "enroll_end": "2027-09-29T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 9,
-         "crm_availability": "No Longer Available",
-         "seats_left": 31,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43359634",
-         "crm_id": "5049549000067881524",
-         "last_sync": "2026-12-11T22:03:36-08:00"
+         "destiny_section_id": "44912752",
+         "crm_id": "5049549000094872060",
+         "last_sync": "2026-12-11T18:04:02-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -150,33 +150,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "Online (self-paced)",
        "modalities": [
         "Online (self-paced)"
        ],
        "sections": [
         {
-         "code": "021",
+         "code": "022",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "enrollment_closed",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-09-30T23:59:00-07:00",
+         "state": "open",
+         "start": "2027-09-23",
+         "end": "2027-12-10",
+         "enroll_start": null,
+         "enroll_end": "2027-09-29T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 10,
-         "crm_availability": "No Longer Available",
-         "seats_left": 30,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43360032",
-         "crm_id": "5049549000067815408",
-         "last_sync": "2026-12-11T16:03:31-08:00"
+         "destiny_section_id": "44902323",
+         "crm_id": "5049549000094667078",
+         "last_sync": "2026-12-11T20:03:46-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -222,33 +222,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
-       "label": "Online",
+       "state": "open",
+       "label": "Online (self-paced)",
        "modalities": [
-        "Online"
+        "Online (self-paced)"
        ],
        "sections": [
         {
-         "code": "021",
-         "modality": "Online",
-         "instruction_method": "Online",
-         "state": "enrollment_closed",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-09-30T16:59:00-07:00",
+         "code": "022",
+         "modality": "Online (self-paced)",
+         "instruction_method": "Online Asynchronous",
+         "state": "open",
+         "start": "2027-09-23",
+         "end": "2027-12-10",
+         "enroll_start": null,
+         "enroll_end": "2027-09-29T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 13,
-         "crm_availability": "No Longer Available",
-         "seats_left": 27,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43367197",
-         "crm_id": "5049549000068040078",
-         "last_sync": "2026-12-11T18:03:13-08:00"
+         "destiny_section_id": "44902801",
+         "crm_id": "5049549000094689059",
+         "last_sync": "2026-12-11T20:03:47-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -296,8 +296,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -387,33 +387,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "Online (self-paced)",
        "modalities": [
         "Online (self-paced)"
        ],
        "sections": [
         {
-         "code": "008",
+         "code": "009",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "enrollment_closed",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
+         "state": "open",
+         "start": "2027-09-23",
+         "end": "2027-12-10",
          "enroll_start": null,
-         "enroll_end": "2026-09-30T23:59:00-07:00",
+         "enroll_end": "2027-09-29T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 8,
-         "crm_availability": "No Longer Available",
-         "seats_left": 32,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43477427",
-         "crm_id": "5049549000071850017",
-         "last_sync": "2026-12-11T14:04:00-08:00"
+         "destiny_section_id": "44902553",
+         "crm_id": "5049549000094765061",
+         "last_sync": "2026-12-11T20:03:55-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -462,7 +462,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -551,7 +551,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -622,8 +622,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -717,7 +717,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -788,8 +788,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -872,33 +872,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "Online (self-paced)",
        "modalities": [
         "Online (self-paced)"
        ],
        "sections": [
         {
-         "code": "008",
+         "code": "009",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "enrollment_closed",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
+         "state": "open",
+         "start": "2027-09-23",
+         "end": "2027-12-10",
          "enroll_start": null,
-         "enroll_end": "2026-09-30T23:59:00-07:00",
+         "enroll_end": "2027-09-29T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 8,
-         "crm_availability": "No Longer Available",
-         "seats_left": 32,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43477427",
-         "crm_id": "5049549000071850017",
-         "last_sync": "2026-12-11T14:04:00-08:00"
+         "destiny_section_id": "44902553",
+         "crm_id": "5049549000094765061",
+         "last_sync": "2026-12-11T20:03:55-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -949,7 +949,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1043,7 +1043,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1113,7 +1113,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -1200,7 +1200,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1272,7 +1272,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1343,8 +1343,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",

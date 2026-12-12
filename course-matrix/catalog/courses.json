@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:17:20+00:00",
+ "generated_at": "2026-12-12T08:17:16+00:00",
  "courses": [
   {
    "code": "ECON X422A",
@@ -98,15 +98,6 @@
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=27420581",
    "min_units": 4,
    "max_units": 4,
-   "on_site": true
-  },
-  {
-   "code": "ECON X499.2",
-   "name": "Financial Economics II",
-   "destiny_course_id": "32464686",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=32464686",
-   "min_units": 2,
-   "max_units": 2,
    "on_site": true
   },
   {
@@ -308,15 +299,6 @@
    "on_site": false
   },
   {
-   "code": "TMP XSB120",
-   "name": "Business Strategy",
-   "destiny_course_id": "25377388",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25377388",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
    "code": "ECON X427A",
    "name": "Income Taxes (Individual)",
    "destiny_course_id": "27961934",
@@ -335,30 +317,12 @@
    "on_site": true
   },
   {
-   "code": "CMPSC X425.4WD",
-   "name": "Advanced HTML & CSS",
-   "destiny_course_id": "41362983",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41362983",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
    "code": "ECON X499.3",
    "name": "Risk and Ethics",
    "destiny_course_id": "32485927",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=32485927",
    "min_units": 1,
    "max_units": 1,
-   "on_site": true
-  },
-  {
-   "code": "ED X319Q",
-   "name": "Professional and Ethical Issues in Behavior Analysis",
-   "destiny_course_id": "35503089",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35503089",
-   "min_units": null,
-   "max_units": null,
    "on_site": true
   },
   {
@@ -447,24 +411,6 @@
    "name": "Basics of ABA and Clinical Intervention Strategies",
    "destiny_course_id": "39154767",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=39154767",
-   "min_units": null,
-   "max_units": null,
-   "on_site": true
-  },
-  {
-   "code": "TMP XSB122",
-   "name": "Entrepreneurship",
-   "destiny_course_id": "25377413",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25377413",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB1",
-   "name": "PRINCIPL ECON MICRO",
-   "destiny_course_id": "16571370",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571370",
    "min_units": null,
    "max_units": null,
    "on_site": true
@@ -659,15 +605,6 @@
    "on_site": true
   },
   {
-   "code": "CMPSC X425.1WD",
-   "name": "Introduction to HTML & CSS",
-   "destiny_course_id": "41362911",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41362911",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
    "code": "TMP X101",
    "name": "Introduction to Technology Management",
    "destiny_course_id": "40884108",
@@ -686,15 +623,6 @@
    "on_site": true
   },
   {
-   "code": "TMP XSB124",
-   "name": "Principles of Marketing",
-   "destiny_course_id": "31231748",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=31231748",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
    "code": "ED X310E",
    "name": "Development and Needs of Children with Autism",
    "destiny_course_id": "40349090",
@@ -711,15 +639,6 @@
    "min_units": 4,
    "max_units": 4,
    "on_site": true
-  },
-  {
-   "code": "TMP XSB127",
-   "name": "MANAGING TECH ORGS",
-   "destiny_course_id": "31715138",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=31715138",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
   },
   {
    "code": "ED X310F",
@@ -830,15 +749,6 @@
    "on_site": true
   },
   {
-   "code": "PSY XSB1",
-   "name": "INTRO TO PSYCH",
-   "destiny_course_id": "16576539",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576539",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "ED X350B",
    "name": "Data-informed Mental Health Supports",
    "destiny_course_id": "37276334",
@@ -873,15 +783,6 @@
    "min_units": 1,
    "max_units": 1,
    "on_site": true
-  },
-  {
-   "code": "PHYS XSB128AL",
-   "name": "ADVANCED LAB",
-   "destiny_course_id": "16576257",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576257",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
   },
   {
    "code": "LAW X402.2",
@@ -938,24 +839,6 @@
    "on_site": false
   },
   {
-   "code": "PHYS XSB115C",
-   "name": "QUANTUM MECHANICS",
-   "destiny_course_id": "16576239",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576239",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB16",
-   "name": "PROBLEM SOLVING I",
-   "destiny_course_id": "25318575",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25318575",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "MGMNT X411.1",
    "name": "Sports Law and Ethics",
    "destiny_course_id": "42695373",
@@ -965,48 +848,12 @@
    "on_site": true
   },
   {
-   "code": "TMP XSB191N",
-   "name": "NEGOTIATION",
-   "destiny_course_id": "40732129",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=40732129",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB120A",
-   "name": "PROB & STATISTICS",
-   "destiny_course_id": "16576480",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576480",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB165A",
-   "name": "ARTIF INTELLIGENCE",
-   "destiny_course_id": "16570690",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570690",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "XLRN 805.OU",
    "name": "Open University",
    "destiny_course_id": "33364019",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=33364019",
    "min_units": null,
    "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB231",
-   "name": "DATA MINING",
-   "destiny_course_id": "27244660",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=27244660",
-   "min_units": 4,
-   "max_units": 4,
    "on_site": false
   },
   {
@@ -1019,15 +866,6 @@
    "on_site": true
   },
   {
-   "code": "ECE XSB271A",
-   "name": "NUM SEARCH METHOD I",
-   "destiny_course_id": "16571257",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571257",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "MGMNT X411",
    "name": "Sports Management Foundations",
    "destiny_course_id": "42692099",
@@ -1035,42 +873,6 @@
    "min_units": 0.5,
    "max_units": 4,
    "on_site": true
-  },
-  {
-   "code": "CMPSC XSB177",
-   "name": "COMPUTER SECURITY",
-   "destiny_course_id": "16570704",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570704",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MCDB XSB111",
-   "name": "INTRO TO PHYSIOL",
-   "destiny_course_id": "16575207",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575207",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "EARTH XSB7",
-   "name": "DINOSAURS",
-   "destiny_course_id": "22951378",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=22951378",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB131",
-   "name": "DATA MINING",
-   "destiny_course_id": "16576490",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576490",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
   },
   {
    "code": "XLRN 831.02",
@@ -1100,15 +902,6 @@
    "on_site": false
   },
   {
-   "code": "COMM XSB1",
-   "name": "INTRO COMMUNICATION",
-   "destiny_course_id": "16570772",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570772",
-   "min_units": 4,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
    "code": "XLRN 809B",
    "name": "ABA Prep Program",
    "destiny_course_id": "34919015",
@@ -1127,51 +920,6 @@
    "on_site": false
   },
   {
-   "code": "CMPSC XSB291K",
-   "name": "SPEC TOPICS CS APPS",
-   "destiny_course_id": "28611247",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=28611247",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "GLOBL XSB2",
-   "name": "GLOBL SOC/ECON/POL",
-   "destiny_course_id": "16573863",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573863",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB5A",
-   "name": "STATISTICS",
-   "destiny_course_id": "16576468",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576468",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "ASTRO XSB1",
-   "name": "BASIC ASTRONOMY",
-   "destiny_course_id": "16569338",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16569338",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB111",
-   "name": "INT COMPUTAT SCI",
-   "destiny_course_id": "16570676",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570676",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "XLRN 833.02",
    "name": "Professional Postgraduate Program",
    "destiny_course_id": "38582970",
@@ -1181,84 +929,12 @@
    "on_site": false
   },
   {
-   "code": "ECON XSB140A",
-   "name": "INTRO ECONOMETRICS",
-   "destiny_course_id": "16571442",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571442",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB171",
-   "name": "INTRO GAME THEORY",
-   "destiny_course_id": "16571453",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571453",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB3A",
-   "name": "FINANCIAL ACCTG",
-   "destiny_course_id": "16571372",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571372",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB8",
-   "name": "TRANS DS PROB STAT",
-   "destiny_course_id": "35186289",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35186289",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "ART XSB1C",
-   "name": "INTRO CONTEMP ART",
-   "destiny_course_id": "25950954",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25950954",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
-   "code": "LAW X440",
-   "name": "Family Law",
-   "destiny_course_id": "16574581",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16574581",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": true
-  },
-  {
-   "code": "MATH XSB108A",
-   "name": "INTRO TO LINEAR ALG",
-   "destiny_course_id": "16575020",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575020",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "XLRN 831.01",
    "name": "Step UPP",
    "destiny_course_id": "32841284",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=32841284",
    "min_units": null,
    "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "XLRN 839.01",
-   "name": "Project Leadership in Academic Research",
-   "destiny_course_id": "40403246",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=40403246",
-   "min_units": 2,
-   "max_units": 2,
    "on_site": false
   },
   {
@@ -1278,15 +954,6 @@
    "min_units": null,
    "max_units": null,
    "on_site": true
-  },
-  {
-   "code": "ME XSB17",
-   "name": "MATH OF ENGR",
-   "destiny_course_id": "16575291",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575291",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
   },
   {
    "code": "MGMNT X411.2",
@@ -1325,159 +992,6 @@
    "on_site": true
   },
   {
-   "code": "MUS XSB11",
-   "name": "FUNDAMENTALS OF MUS",
-   "destiny_course_id": "16575797",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575797",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB134A",
-   "name": "FIN MANAGEMENT",
-   "destiny_course_id": "16571424",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571424",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB137A",
-   "name": "MANAGERIAL ACCTG",
-   "destiny_course_id": "16571433",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571433",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB189",
-   "name": "LAW AND ETHICS",
-   "destiny_course_id": "16571468",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571468",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB176A",
-   "name": "COMP COMM NETWORKS",
-   "destiny_course_id": "16570701",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570701",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB279",
-   "name": "TOPICS IN SECURITY",
-   "destiny_course_id": "16570732",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570732",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB291A",
-   "name": "SPEC TOPIC APPS GEN",
-   "destiny_course_id": "29172523",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=29172523",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB292F",
-   "name": "SPEC TOP FOUN GEN",
-   "destiny_course_id": "29482696",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=29482696",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB32",
-   "name": "OBJ ORIENT DESIGN",
-   "destiny_course_id": "16570662",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570662",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "FEMST XSB20",
-   "name": "INTRO GENDER POWER",
-   "destiny_course_id": "34542022",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=34542022",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB181",
-   "name": "INTRO COMP VISION",
-   "destiny_course_id": "30636752",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=30636752",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB221A",
-   "name": "DEV PHYS I",
-   "destiny_course_id": "16571196",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571196",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CH E XSB140B",
-   "name": "CHEM REACTION ENGR",
-   "destiny_course_id": "16570135",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570135",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CH E XSB152A",
-   "name": "PROC DYN & CONTROL",
-   "destiny_course_id": "16570138",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570138",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "CHEM XSB109C",
-   "name": "ORGANIC CHEMISTRY",
-   "destiny_course_id": "16570251",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570251",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "TMP XSB191VC",
-   "name": "VENTURE CAPITAL/PE",
-   "destiny_course_id": "40732202",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=40732202",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "WRIT XSB2",
-   "name": "ACADEMIC WRITING",
-   "destiny_course_id": "16577288",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16577288",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
    "code": "XLRN 802.CR",
    "name": "Cleanroom Technician",
    "destiny_course_id": "35433606",
@@ -1503,213 +1017,6 @@
    "min_units": null,
    "max_units": null,
    "on_site": true
-  },
-  {
-   "code": "COMM XSB150",
-   "name": "GRP COM MULT CONTXT",
-   "destiny_course_id": "16570811",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570811",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "EARTH XSB10",
-   "name": "ANTARCTICA",
-   "destiny_course_id": "26578006",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=26578006",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECE X448",
-   "name": "Introduction to Infrared Imaging Technology",
-   "destiny_course_id": "35433653",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35433653",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB122A",
-   "name": "VLSI PRINCIPLES",
-   "destiny_course_id": "26579198",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=26579198",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB132",
-   "name": "INTRO ELEC DEVICE",
-   "destiny_course_id": "16571105",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571105",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB8",
-   "name": "TRANS HIGHER MATH",
-   "destiny_course_id": "16574979",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16574979",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MATRL XSB185",
-   "name": "MATERIALS IN ENGR.",
-   "destiny_course_id": "16575115",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575115",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MCDB XSB184",
-   "name": "INTERNSHIP BIOLOGY",
-   "destiny_course_id": "16575240",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575240",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB103",
-   "name": "DYNAMICAL SYSTEMS",
-   "destiny_course_id": "39558882",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=39558882",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB105",
-   "name": "MECH ENGR LAB",
-   "destiny_course_id": "16575298",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575298",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB107",
-   "name": "MACHINE LEARNING",
-   "destiny_course_id": "37119111",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=37119111",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB11",
-   "name": "INTRO CONCEPTS ME",
-   "destiny_course_id": "32419530",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=32419530",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB152A",
-   "name": "FLUID MECHANICS",
-   "destiny_course_id": "16575335",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575335",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "EEMB XSB40",
-   "name": "ECOL OF DISEASE",
-   "destiny_course_id": "23236150",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=23236150",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ENGR XSB101",
-   "name": "ETHICS IN ENGR",
-   "destiny_course_id": "16572956",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16572956",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ENV S XSB1",
-   "name": "INTRO ENVIR STUDIES",
-   "destiny_course_id": "16573116",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573116",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ENV S XSB163A",
-   "name": "WATER SUPPLY & DEMD",
-   "destiny_course_id": "35617257",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35617257",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PHYS XSB231A",
-   "name": "GENERAL RELATIVITY",
-   "destiny_course_id": "16576296",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576296",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PHYS XSB250",
-   "name": "SPEC TOP IN PHYSICS",
-   "destiny_course_id": "25626914",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25626914",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB100",
-   "name": "DS_CONC&ANLS",
-   "destiny_course_id": "34784684",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=34784684",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB120B",
-   "name": "PROB & STATISTICS",
-   "destiny_course_id": "16576481",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576481",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB126",
-   "name": "REGRESSION ANALYSIS",
-   "destiny_course_id": "16576488",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576488",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB171",
-   "name": "MATH COMPOUND INT",
-   "destiny_course_id": "16576498",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576498",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
   },
   {
    "code": "LAW X403",
@@ -1820,33 +1127,6 @@
    "on_site": true
   },
   {
-   "code": "LING X464.2A",
-   "name": "Pronunciation for Clear Speaking",
-   "destiny_course_id": "41357593",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41357593",
-   "min_units": 0.5,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "LING X466.1",
-   "name": "Intensive English",
-   "destiny_course_id": "27294106",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=27294106",
-   "min_units": 12,
-   "max_units": 14,
-   "on_site": false
-  },
-  {
-   "code": "LING X482.2A",
-   "name": "Academic Reading & Writing",
-   "destiny_course_id": "41357666",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41357666",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "LING X482.2B",
    "name": "Academic Reading and Writing II",
    "destiny_course_id": "41502186",
@@ -1856,462 +1136,12 @@
    "on_site": false
   },
   {
-   "code": "LING X482B",
-   "name": "Communication and Culture II",
-   "destiny_course_id": "41501499",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41501499",
-   "min_units": 0.5,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "LING XSB3B",
-   "name": "AC ENGL",
-   "destiny_course_id": "35628999",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35628999",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB104A",
-   "name": "INTRO NUM ANALYSIS",
-   "destiny_course_id": "16575016",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575016",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB4A",
-   "name": "LIN ALG W/APPS",
-   "destiny_course_id": "25997050",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25997050",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB4B",
-   "name": "DIFF EQUATIONS",
-   "destiny_course_id": "26328962",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=26328962",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB6B",
-   "name": "VECTOR CALCULUS 2",
-   "destiny_course_id": "24084046",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=24084046",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB147A",
-   "name": "CONTROL SYSTEMS",
-   "destiny_course_id": "16571123",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571123",
-   "min_units": 4,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB162A",
-   "name": "QUANTUM ELEC MATRLS",
-   "destiny_course_id": "16571147",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571147",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB146A",
-   "name": "ANALOG COMMUNICATN",
-   "destiny_course_id": "16571121",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571121",
-   "min_units": 4,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB14",
-   "name": "STATICS",
-   "destiny_course_id": "16575288",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575288",
-   "min_units": 3,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSTAT XSB207A",
-   "name": "STATISTICAL THEORY",
-   "destiny_course_id": "16576507",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576507",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PHYS XSB215A",
-   "name": "QUANTUM MECHANICS",
-   "destiny_course_id": "16576279",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576279",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB145A",
-   "name": "COMM ELECTRONICS",
-   "destiny_course_id": "16571118",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571118",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "CHEM XSB113A",
-   "name": "PHYSICAL CHEMISTRY",
-   "destiny_course_id": "16570257",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570257",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "GEOG XSB4",
-   "name": "LAND, WATER & LIFE",
-   "destiny_course_id": "32401840",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=32401840",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATRL XSB222A",
-   "name": "COLLOIDS & INTRF I",
-   "destiny_course_id": "16575145",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575145",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB10C",
-   "name": "FOUNDTN CIRC & SYS",
-   "destiny_course_id": "29884022",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=29884022",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "CH E XSB132B",
-   "name": "COMP METHODS IN CHE",
-   "destiny_course_id": "16570130",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570130",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "GEOG XSB172",
-   "name": "INTER GEOG DATA",
-   "destiny_course_id": "16573644",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573644",
-   "min_units": 3,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "GEOG XSB176A",
-   "name": "INTRO GEOG INF SYS",
-   "destiny_course_id": "16573648",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573648",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB235",
-   "name": "STOCH PROC IN ENGR",
-   "destiny_course_id": "16571212",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571212",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSY XSB155",
-   "name": "EVLUTION & CGNITION",
-   "destiny_course_id": "16576611",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576611",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB111A",
-   "name": "INTRO TO ABSTR ALGB",
-   "destiny_course_id": "16575026",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575026",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB218A",
-   "name": "COMM ELECTRONICS",
-   "destiny_course_id": "16571190",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571190",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB113",
-   "name": "NON-EUCLIDEAN GEOM",
-   "destiny_course_id": "16575029",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575029",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB139",
-   "name": "PROB & STAT",
-   "destiny_course_id": "16571111",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571111",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB138A",
-   "name": "INCOME TAXATION",
-   "destiny_course_id": "16571437",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571437",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ENV S XSB60",
-   "name": "APPLIED ECOLOGY",
-   "destiny_course_id": "35071959",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35071959",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ENV S XSB95",
-   "name": "RESTORATION SKILLS",
-   "destiny_course_id": "26589892",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=26589892",
-   "min_units": 1,
-   "max_units": 1,
-   "on_site": false
-  },
-  {
-   "code": "PHYS XSB21",
-   "name": "GEN PHYS",
-   "destiny_course_id": "16576214",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576214",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CHEM XSB134",
-   "name": "CHEM SYN BIO MOL",
-   "destiny_course_id": "36291255",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=36291255",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "MATRL XSB100A",
-   "name": "STRUCT. & PROP. I",
-   "destiny_course_id": "16575109",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575109",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "PHYS XSB137",
-   "name": "PLANETS",
-   "destiny_course_id": "37722227",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=37722227",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB118A",
-   "name": "INTRO REAL ANALYSIS",
-   "destiny_course_id": "16575035",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575035",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "TMP XSB191L",
-   "name": "LEADING IN TECH",
-   "destiny_course_id": "40166082",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=40166082",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSY XSB105",
-   "name": "DEVELOPMENTAL PSYCH",
-   "destiny_course_id": "16576551",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576551",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB10A",
-   "name": "FOUNDTN CIRC & SYS",
-   "destiny_course_id": "41635429",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41635429",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "DANCE XSB45",
-   "name": "HIST & APPREC DANCE",
-   "destiny_course_id": "16570970",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570970",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "COMM XSB145",
-   "name": "MEDIA ENTERTAINMENT",
-   "destiny_course_id": "16570810",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570810",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "WRIT XSB105PS",
-   "name": "WRIT PUB SPEAKING",
-   "destiny_course_id": "27252870",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=27252870",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CHEM XSB1C",
-   "name": "GEN CHEM",
-   "destiny_course_id": "16570224",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570224",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "CNCSP XSB102",
-   "name": "PRAC APPLIED PSYCH",
-   "destiny_course_id": "16570748",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570748",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
-   "code": "ENGL XSB22",
-   "name": "LIT & ENVIRONMENT",
-   "destiny_course_id": "27821622",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=27821622",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "TMP XSB191FM",
-   "name": "INVEST & FINL MGMT",
-   "destiny_course_id": "43256925",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=43256925",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "THTR XSB142",
-   "name": "I.V. LIVE",
-   "destiny_course_id": "28310914",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=28310914",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
-   "code": "LING XSB36",
-   "name": "AF AM ENG",
-   "destiny_course_id": "43201500",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=43201500",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB201A",
-   "name": "REAL ANALYSIS",
-   "destiny_course_id": "16575068",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575068",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB220A",
-   "name": "MODERN ALGEBRA",
-   "destiny_course_id": "16575079",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575079",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "GREEK XSB1",
-   "name": "ELEMENTARY GREEK",
-   "destiny_course_id": "16573892",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573892",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "XLRN 801.CR",
    "name": "Introduction to the Semiconductor Ecosystem",
    "destiny_course_id": "35433569",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35433569",
    "min_units": null,
    "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "XLRN 850.COU",
-   "name": "Coursera Content Development",
-   "destiny_course_id": "41954902",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41954902",
-   "min_units": 0,
-   "max_units": 0,
    "on_site": false
   },
   {
@@ -2333,75 +1163,12 @@
    "on_site": true
   },
   {
-   "code": "ED X325A",
-   "name": "Program Evaluation Fundamentals",
-   "destiny_course_id": "42774831",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=42774831",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
    "code": "XLRN 831.03",
    "name": "UCSB Modified Connect Program (AELP)",
    "destiny_course_id": "43952935",
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=43952935",
    "min_units": null,
    "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "WRIT XSB105R",
-   "name": "RHETORIC AND WRIT",
-   "destiny_course_id": "43951623",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=43951623",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "FR XSB156A",
-   "name": "FRENCH CINEMA",
-   "destiny_course_id": "44025566",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44025566",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MCDB XSB1AZ",
-   "name": "SELECT TOPICS 1A",
-   "destiny_course_id": "44035384",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44035384",
-   "min_units": 1,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "INT XSB10",
-   "name": "TRANS ACADEMIC EXC",
-   "destiny_course_id": "44028919",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44028919",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
-   "code": "COMM XSB125",
-   "name": "DIGITAL CONSUMER BX",
-   "destiny_course_id": "41628130",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41628130",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ANTH X401",
-   "name": "Introduction to CRM: Policy, Law, and Ethics",
-   "destiny_course_id": "44142497",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44142497",
-   "min_units": 4,
-   "max_units": 4,
    "on_site": false
   },
   {
@@ -2423,132 +1190,6 @@
    "on_site": false
   },
   {
-   "code": "LING X466.3",
-   "name": "AELP - Intensive English",
-   "destiny_course_id": "44392969",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44392969",
-   "min_units": 12,
-   "max_units": 14,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB2A",
-   "name": "CALC W/ ALG & TRIG",
-   "destiny_course_id": "44603854",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44603854",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "PORT W XSB1",
-   "name": "OL ELEM PORT I",
-   "destiny_course_id": "44637583",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44637583",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PHYS XSB7C",
-   "name": "BASIC PHYSICS",
-   "destiny_course_id": "44630794",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44630794",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB125CV",
-   "name": "SP: LEARNING IN MPC",
-   "destiny_course_id": "44618333",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44618333",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "RG ST XSB111",
-   "name": "ME WOMEN POL & REL",
-   "destiny_course_id": "44648448",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44648448",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "COMM XSB160NC",
-   "name": "NEUROSCI COMM",
-   "destiny_course_id": "44549405",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44549405",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "SOC XSB130SR",
-   "name": "SOC REV",
-   "destiny_course_id": "44651364",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44651364",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSY XSB183",
-   "name": "PSYCHOPATHOLOGY",
-   "destiny_course_id": "44644996",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44644996",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "TMP XSB191SI",
-   "name": "SOCIAL INNOVATION",
-   "destiny_course_id": "44656524",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44656524",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "RG ST XSB84",
-   "name": "INTRO ISLAMIC CIV",
-   "destiny_course_id": "44648268",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44648268",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ENGL XSB37",
-   "name": "LAW IN EVERYDAY",
-   "destiny_course_id": "44573008",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44573008",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "TMP XSB273",
-   "name": "TECH STRATEGY",
-   "destiny_course_id": "44656660",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44656660",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECON XSB95",
-   "name": "INTRO FINANCE",
-   "destiny_course_id": "44562159",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44562159",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
    "code": "ED X320OBM",
    "name": "Intro to Organizational Behavior Management",
    "destiny_course_id": "44708617",
@@ -2556,276 +1197,6 @@
    "min_units": 5,
    "max_units": 5,
    "on_site": true
-  },
-  {
-   "code": "ECE XSB189A",
-   "name": "SR CMPTR PRJCT",
-   "destiny_course_id": "16571156",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571156",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "PSY XSB158",
-   "name": "POSITIVE PSYCHOLOGY",
-   "destiny_course_id": "28913622",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=28913622",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "SOC XSB170J",
-   "name": "JUVENILE JUSTICE",
-   "destiny_course_id": "30688753",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=30688753",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB231",
-   "name": "TOP COMB ALGORITHMS",
-   "destiny_course_id": "25319274",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25319274",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ART XSB1A",
-   "name": "VISUAL LITERACY",
-   "destiny_course_id": "32365487",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=32365487",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
-  },
-  {
-   "code": "ARTHI XSB113F",
-   "name": "BERNINI",
-   "destiny_course_id": "16568614",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16568614",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB145",
-   "name": "INTRO TO TOPOLOGY",
-   "destiny_course_id": "16575055",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575055",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CHIN XSB122A",
-   "name": "ADV MODERN CHINESE",
-   "destiny_course_id": "16570376",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570376",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB117",
-   "name": "METHODS OF ANALYSIS",
-   "destiny_course_id": "16575034",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575034",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ENV S XSB165A",
-   "name": "ENVT IMPACT ANALYS",
-   "destiny_course_id": "16573186",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573186",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB157",
-   "name": "INTRO MULTIPHYS SIM",
-   "destiny_course_id": "28292034",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=28292034",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "CMPSC XSB209",
-   "name": "LOGIC IN CS",
-   "destiny_course_id": "25963620",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=25963620",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "XLRN 805.01",
-   "name": "Q/A Automation",
-   "destiny_course_id": "44782268",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44782268",
-   "min_units": null,
-   "max_units": null,
-   "on_site": false
-  },
-  {
-   "code": "ENV S XSB187",
-   "name": "IDEA OF NATURE",
-   "destiny_course_id": "16573198",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16573198",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "SPAN XSB1",
-   "name": "ELEMENTARY SPANISH",
-   "destiny_course_id": "16577117",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16577117",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MATH XSB119A",
-   "name": "ORD DIFF EQUATIONS",
-   "destiny_course_id": "16575038",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575038",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "MUS A XSB134",
-   "name": "WIND ENSEMBLE",
-   "destiny_course_id": "16575964",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575964",
-   "min_units": 1,
-   "max_units": 1,
-   "on_site": false
-  },
-  {
-   "code": "FAMST XSB115",
-   "name": "SOUND PRODUCTION",
-   "destiny_course_id": "35619787",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=35619787",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CLASS XSB20B",
-   "name": "GREEK CURR ENGL",
-   "destiny_course_id": "16570398",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570398",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB243A",
-   "name": "DIGITAL COMM THEORY",
-   "destiny_course_id": "16571220",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571220",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "POL S XSB115",
-   "name": "LAW IN MODERN STATE",
-   "destiny_course_id": "16576336",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576336",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ECE XSB10AL",
-   "name": "FOUNDTN CIRC LAB",
-   "destiny_course_id": "41635464",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=41635464",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
-   "code": "XLRN 839.04",
-   "name": "Entrepreneurship",
-   "destiny_course_id": "40403797",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=40403797",
-   "min_units": 2,
-   "max_units": 2,
-   "on_site": false
-  },
-  {
-   "code": "MAT XSB258",
-   "name": "AEROSPACE CULTURE",
-   "destiny_course_id": "16574928",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16574928",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ME XSB167",
-   "name": "STRUCTURAL ANALYSIS",
-   "destiny_course_id": "16575358",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575358",
-   "min_units": 3,
-   "max_units": 3,
-   "on_site": false
-  },
-  {
-   "code": "MUS A XSB34",
-   "name": "WIND ENSEMBLE",
-   "destiny_course_id": "16575944",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16575944",
-   "min_units": 1,
-   "max_units": 1,
-   "on_site": false
-  },
-  {
-   "code": "WRIT XSB107B",
-   "name": "BUS ADMIN WRIT",
-   "destiny_course_id": "23004358",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=23004358",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "WRIT XSB109F",
-   "name": "WRIT ABOUT FILM",
-   "destiny_course_id": "16577296",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16577296",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "ARTHI XSB5B",
-   "name": "INTRO MUSEUM STUDY",
-   "destiny_course_id": "27182102",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=27182102",
-   "min_units": 4,
-   "max_units": 4,
-   "on_site": false
-  },
-  {
-   "code": "CHIN XSB1",
-   "name": "ELEM MODRN CHINESE",
-   "destiny_course_id": "16570348",
-   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16570348",
-   "min_units": 5,
-   "max_units": 5,
-   "on_site": false
   },
   {
    "code": "XLRN 870C",

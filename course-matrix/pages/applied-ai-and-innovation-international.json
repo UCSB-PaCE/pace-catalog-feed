@@ -2,7 +2,7 @@
  "page": "applied-ai-and-innovation-international",
  "page_url": "https://professional.ucsb.edu/applied-ai-and-innovation-international",
  "page_title": "Applied AI and Innovation, International",
- "generated_at": "2026-12-12T07:17:20+00:00",
+ "generated_at": "2026-12-12T08:17:16+00:00",
  "certificate": {
   "code": "CE0072",
   "name": "Applied AI and Innovation",
@@ -20,7 +20,7 @@
   }
  ],
  "window": {
-  "Fall": "Fall 2026",
+  "Fall": "Fall 2027",
   "Winter": "Winter 2027",
   "Spring": "Spring 2027",
   "Summer": "Summer 2027"
@@ -64,33 +64,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "UCSB",
        "modalities": [
         "UCSB"
        ],
        "sections": [
         {
-         "code": "004",
+         "code": "008",
          "modality": "UCSB",
          "instruction_method": "In Class",
-         "state": "enrollment_closed",
-         "start": "2026-09-30",
-         "end": "2026-12-09",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-10-06T23:59:00-07:00",
-         "capacity": 28,
-         "enrolled": 22,
-         "crm_availability": "No Longer Available",
-         "seats_left": 6,
+         "state": "open",
+         "start": "2027-09-29",
+         "end": "2027-12-08",
+         "enroll_start": null,
+         "enroll_end": "2027-10-05T23:59:00-07:00",
+         "capacity": 40,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43371488",
-         "crm_id": "5049549000068040093",
-         "last_sync": "2026-12-11T16:03:35-08:00"
+         "destiny_section_id": "44894054",
+         "crm_id": "5049549000094471069",
+         "last_sync": "2026-12-11T22:03:27-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -200,33 +200,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "UCSB",
        "modalities": [
         "UCSB"
        ],
        "sections": [
         {
-         "code": "004",
+         "code": "008",
          "modality": "UCSB",
          "instruction_method": "In Class",
-         "state": "enrollment_closed",
-         "start": "2026-09-29",
-         "end": "2026-12-08",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-10-05T23:59:00-07:00",
+         "state": "open",
+         "start": "2027-09-28",
+         "end": "2027-12-07",
+         "enroll_start": null,
+         "enroll_end": "2027-10-04T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 39,
-         "crm_availability": "No Longer Available",
-         "seats_left": 1,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43371809",
-         "crm_id": "5049549000068029268",
-         "last_sync": "2026-12-11T16:03:55-08:00"
+         "destiny_section_id": "44894305",
+         "crm_id": "5049549000094521072",
+         "last_sync": "2026-12-11T22:03:42-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -280,7 +280,7 @@
          "units": 4,
          "destiny_section_id": "44265297",
          "crm_id": "5049549000084650012",
-         "last_sync": "2026-12-11T14:03:43-08:00"
+         "last_sync": "2026-12-12T00:03:54-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -336,33 +336,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "UCSB",
        "modalities": [
         "UCSB"
        ],
        "sections": [
         {
-         "code": "003",
+         "code": "007",
          "modality": "UCSB",
          "instruction_method": "In Class",
-         "state": "enrollment_closed",
-         "start": "2026-10-01",
-         "end": "2026-12-10",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-10-07T23:59:00-07:00",
+         "state": "open",
+         "start": "2027-09-30",
+         "end": "2027-12-09",
+         "enroll_start": null,
+         "enroll_end": "2027-10-06T23:59:00-07:00",
          "capacity": 40,
-         "enrolled": 34,
-         "crm_availability": "No Longer Available",
-         "seats_left": 6,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43372277",
-         "crm_id": "5049549000068045164",
-         "last_sync": "2026-12-11T16:03:36-08:00"
+         "destiny_section_id": "44894534",
+         "crm_id": "5049549000094577052",
+         "last_sync": "2026-12-11T22:03:48-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",

@@ -2,7 +2,7 @@
  "page": "certificate-human-resource-management",
  "page_url": "https://professional.ucsb.edu/certificate-human-resource-management",
  "page_title": "Human Resource Management",
- "generated_at": "2026-12-12T07:17:20+00:00",
+ "generated_at": "2026-12-12T08:17:16+00:00",
  "certificate": {
   "code": "CE0036",
   "name": "Human Resource Management Essentials",
@@ -13,7 +13,7 @@
  },
  "issues": [],
  "window": {
-  "Fall": "Fall 2026",
+  "Fall": "Fall 2027",
   "Winter": "Winter 2027",
   "Spring": "Spring 2027",
   "Summer": "Summer 2027"
@@ -56,12 +56,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "not_scheduled",
-       "label": "N/A",
-       "modalities": [],
-       "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "state": "open",
+       "label": "Online (live)",
+       "modalities": [
+        "Online (live)"
+       ],
+       "sections": [
+        {
+         "code": "068",
+         "modality": "Online (live)",
+         "instruction_method": "Online Live",
+         "state": "open",
+         "start": "2027-09-28",
+         "end": "2027-12-07",
+         "enroll_start": null,
+         "enroll_end": "2027-10-04T23:59:00-07:00",
+         "capacity": 40,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
+         "units": 4,
+         "destiny_section_id": "44901185",
+         "crm_id": "5049549000094782051",
+         "last_sync": "2026-12-11T18:03:50-08:00"
+        }
+       ],
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -134,33 +155,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "Online (blended)",
        "modalities": [
         "Online (blended)"
        ],
        "sections": [
         {
-         "code": "027",
+         "code": "029",
          "modality": "Online (blended)",
          "instruction_method": "Online Blended",
-         "state": "enrollment_closed",
-         "start": "2026-09-28",
-         "end": "2026-12-07",
+         "state": "open",
+         "start": "2027-09-27",
+         "end": "2027-12-06",
          "enroll_start": null,
-         "enroll_end": "2026-10-04T16:59:00-07:00",
-         "capacity": 30,
-         "enrolled": 9,
-         "crm_availability": "No Longer Available",
-         "seats_left": 21,
+         "enroll_end": "2027-10-03T23:59:00-07:00",
+         "capacity": 40,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
          "units": 4,
-         "destiny_section_id": "43448220",
-         "crm_id": "5049549000071010208",
-         "last_sync": "2026-12-11T20:04:04-08:00"
+         "destiny_section_id": "44901587",
+         "crm_id": "5049549000094710047",
+         "last_sync": "2026-12-11T18:03:44-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -231,8 +252,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -328,33 +349,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
+       "state": "open",
        "label": "UCSB",
        "modalities": [
         "UCSB"
        ],
        "sections": [
         {
-         "code": "031",
+         "code": "035",
          "modality": "UCSB",
          "instruction_method": "In Class",
-         "state": "enrollment_closed",
-         "start": "2026-09-28",
-         "end": "2026-12-07",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-10-04T23:59:00-07:00",
-         "capacity": 28,
-         "enrolled": 24,
-         "crm_availability": "No Longer Available",
-         "seats_left": 4,
+         "state": "open",
+         "start": "2027-09-27",
+         "end": "2027-12-06",
+         "enroll_start": null,
+         "enroll_end": "2027-10-03T23:59:00-07:00",
+         "capacity": 24,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 24,
          "units": 4,
-         "destiny_section_id": "43358418",
-         "crm_id": "5049549000067797451",
-         "last_sync": "2026-12-11T22:03:47-08:00"
+         "destiny_section_id": "44865466",
+         "crm_id": "5049549000093203029",
+         "last_sync": "2026-12-11T18:03:11-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -379,7 +400,7 @@
          "units": 4,
          "destiny_section_id": "44150178",
          "crm_id": "5049549000081117007",
-         "last_sync": "2026-12-11T14:03:50-08:00"
+         "last_sync": "2026-12-12T00:04:01-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -466,7 +487,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -517,33 +538,33 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
-       "label": "HyFlex",
+       "state": "open",
+       "label": "UCSB",
        "modalities": [
-        "HyFlex"
+        "UCSB"
        ],
        "sections": [
         {
-         "code": "012",
-         "modality": "HyFlex",
-         "instruction_method": "HyFlex",
-         "state": "enrollment_closed",
-         "start": "2026-09-30",
-         "end": "2026-12-09",
-         "enroll_start": "2026-04-19T17:00:00-07:00",
-         "enroll_end": "2026-10-06T16:59:00-07:00",
+         "code": "015",
+         "modality": "UCSB",
+         "instruction_method": "In Class",
+         "state": "open",
+         "start": "2027-09-29",
+         "end": "2027-12-08",
+         "enroll_start": null,
+         "enroll_end": "2027-10-05T23:59:00-07:00",
          "capacity": 28,
-         "enrolled": 27,
-         "crm_availability": "No Longer Available",
-         "seats_left": 1,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 28,
          "units": 4,
-         "destiny_section_id": "43372943",
-         "crm_id": "5049549000068028123",
-         "last_sync": "2026-12-11T16:03:41-08:00"
+         "destiny_section_id": "44894839",
+         "crm_id": "5049549000094498062",
+         "last_sync": "2026-12-11T16:03:33-08:00"
         }
        ],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -626,7 +647,7 @@
          "units": 4,
          "destiny_section_id": "44897336",
          "crm_id": "5049549000094666013",
-         "last_sync": "2026-12-11T16:03:14-08:00"
+         "last_sync": "2026-12-12T00:04:18-08:00"
         }
        ],
        "hidden_sections": 0,

@@ -2,18 +2,18 @@
  "page": "behavior-supports-systems",
  "page_url": "https://professional.ucsb.edu/behavior-supports-systems",
  "page_title": "Behavior Supports and Systems",
- "generated_at": "2026-12-12T07:17:20+00:00",
+ "generated_at": "2026-12-12T08:17:16+00:00",
  "certificate": {
   "code": "CE0065",
   "name": "Naturalistic Developmental Behavioral Interventions",
-  "synced": "2026-12-10T12:03:13-08:00",
+  "synced": "2026-12-12T00:03:38-08:00",
   "all": [
    "CE0065"
   ]
  },
  "issues": [],
  "window": {
-  "Fall": "Fall 2026",
+  "Fall": "Fall 2027",
   "Winter": "Winter 2027",
   "Spring": "Spring 2027",
   "Summer": "Summer 2027"
@@ -58,7 +58,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -127,7 +127,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -212,7 +212,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -281,7 +281,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -350,7 +350,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -419,7 +419,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",

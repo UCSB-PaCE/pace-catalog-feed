@@ -2,7 +2,7 @@
  "page": "certificate-strategic-investments",
  "page_url": "https://professional.ucsb.edu/certificate-strategic-investments",
  "page_title": "Strategic Investments",
- "generated_at": "2026-12-12T07:17:20+00:00",
+ "generated_at": "2026-12-12T08:17:16+00:00",
  "certificate": {
   "code": "CE0030",
   "name": "Strategic Investments",
@@ -13,7 +13,7 @@
  },
  "issues": [],
  "window": {
-  "Fall": "Fall 2026",
+  "Fall": "Fall 2027",
   "Winter": "Winter 2027",
   "Spring": "Spring 2027",
   "Summer": "Summer 2027"
@@ -72,33 +72,12 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
-       "label": "Hybrid",
-       "modalities": [
-        "Hybrid"
-       ],
-       "sections": [
-        {
-         "code": "019",
-         "modality": "Hybrid",
-         "instruction_method": "Hybrid",
-         "state": "enrollment_closed",
-         "start": "2026-10-06",
-         "end": "2026-10-27",
-         "enroll_start": null,
-         "enroll_end": "2026-10-06T23:59:00-07:00",
-         "capacity": 50,
-         "enrolled": 32,
-         "crm_availability": "No Longer Available",
-         "seats_left": 18,
-         "units": 2,
-         "destiny_section_id": "44333546",
-         "crm_id": "5049549000086195061",
-         "last_sync": "2026-11-23T10:16:43-08:00"
-        }
-       ],
+       "state": "not_scheduled",
+       "label": "N/A",
+       "modalities": [],
+       "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -162,33 +141,12 @@
      ],
      "terms": {
       "Fall": {
-       "state": "enrollment_closed",
-       "label": "Hybrid",
-       "modalities": [
-        "Hybrid"
-       ],
-       "sections": [
-        {
-         "code": "019",
-         "modality": "Hybrid",
-         "instruction_method": "Hybrid",
-         "state": "enrollment_closed",
-         "start": "2026-10-26",
-         "end": "2026-11-16",
-         "enroll_start": null,
-         "enroll_end": "2026-10-26T23:59:00-07:00",
-         "capacity": 50,
-         "enrolled": 29,
-         "crm_availability": "No Longer Available",
-         "seats_left": 21,
-         "units": 2,
-         "destiny_section_id": "44333760",
-         "crm_id": "5049549000086189048",
-         "last_sync": "2026-11-23T22:03:48-08:00"
-        }
-       ],
+       "state": "not_scheduled",
+       "label": "N/A",
+       "modalities": [],
+       "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -236,8 +194,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -307,7 +265,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -362,7 +320,7 @@
      "code": "ECON XSB1",
      "title": "ECON XSB1 - PRINCIPL ECON MICRO",
      "crm_name": "PRINCIPL ECON MICRO",
-     "units": 5,
+     "units": "",
      "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16571370",
      "destiny_course_id": "16571370",
      "crm_id": "5049549000066780409",
@@ -371,87 +329,12 @@
      ],
      "terms": {
       "Fall": {
-       "state": "open",
-       "label": "TBD",
-       "modalities": [
-        "TBD"
-       ],
-       "sections": [
-        {
-         "code": "539",
-         "modality": "TBD",
-         "instruction_method": null,
-         "state": "open",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": null,
-         "enroll_end": null,
-         "capacity": 100,
-         "enrolled": 10,
-         "crm_availability": "No Longer Available",
-         "seats_left": 90,
-         "units": 5,
-         "destiny_section_id": "44560600",
-         "crm_id": "5049549000090454015",
-         "last_sync": "2026-12-11T22:03:38-08:00"
-        },
-        {
-         "code": "535",
-         "modality": "TBD",
-         "instruction_method": null,
-         "state": "open",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": null,
-         "enroll_end": null,
-         "capacity": 100,
-         "enrolled": 14,
-         "crm_availability": "No Longer Available",
-         "seats_left": 86,
-         "units": 5,
-         "destiny_section_id": "44560516",
-         "crm_id": "5049549000090486012",
-         "last_sync": "2026-12-11T22:03:40-08:00"
-        },
-        {
-         "code": "536",
-         "modality": "TBD",
-         "instruction_method": null,
-         "state": "open",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": null,
-         "enroll_end": null,
-         "capacity": 100,
-         "enrolled": 1,
-         "crm_availability": "No Longer Available",
-         "seats_left": 99,
-         "units": 5,
-         "destiny_section_id": "44560537",
-         "crm_id": "5049549000092004011",
-         "last_sync": "2026-12-11T20:03:26-08:00"
-        },
-        {
-         "code": "527",
-         "modality": "TBD",
-         "instruction_method": null,
-         "state": "open",
-         "start": "2026-09-24",
-         "end": "2026-12-11",
-         "enroll_start": null,
-         "enroll_end": null,
-         "capacity": 100,
-         "enrolled": 0,
-         "crm_availability": "No Longer Available",
-         "seats_left": 100,
-         "units": 5,
-         "destiny_section_id": "44560348",
-         "crm_id": "5049549000092617089",
-         "last_sync": "2026-12-11T18:02:57-08:00"
-        }
-       ],
+       "state": "not_scheduled",
+       "label": "N/A",
+       "modalities": [],
+       "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -515,8 +398,8 @@
        "label": "N/A",
        "modalities": [],
        "sections": [],
-       "hidden_sections": 1,
-       "term": "Fall 2026"
+       "hidden_sections": 0,
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -602,7 +485,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -700,7 +583,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -748,7 +631,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -796,7 +679,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -844,7 +727,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -892,7 +775,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -940,7 +823,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -988,7 +871,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1036,7 +919,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1084,7 +967,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1132,7 +1015,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "open",
@@ -1201,7 +1084,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1249,7 +1132,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1297,7 +1180,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
@@ -1345,7 +1228,7 @@
        "modalities": [],
        "sections": [],
        "hidden_sections": 0,
-       "term": "Fall 2026"
+       "term": "Fall 2027"
       },
       "Winter": {
        "state": "not_scheduled",
