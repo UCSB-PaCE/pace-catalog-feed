@@ -2,7 +2,7 @@
  "page": "certificate-professional-accounting",
  "page_url": "https://professional.ucsb.edu/certificate-professional-accounting",
  "page_title": "Professional Accounting",
- "generated_at": "2026-12-12T13:17:16+00:00",
+ "generated_at": "2026-12-12T14:17:22+00:00",
  "certificate": {
   "code": "CE0079",
   "name": "Professional Accounting",
@@ -172,7 +172,7 @@
          "units": 4,
          "destiny_section_id": "44902323",
          "crm_id": "5049549000094667078",
-         "last_sync": "2026-12-11T20:03:46-08:00"
+         "last_sync": "2026-12-12T06:03:23-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -244,7 +244,7 @@
          "units": 4,
          "destiny_section_id": "44902801",
          "crm_id": "5049549000094689059",
-         "last_sync": "2026-12-11T20:03:47-08:00"
+         "last_sync": "2026-12-12T06:03:24-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -409,7 +409,7 @@
          "units": 4,
          "destiny_section_id": "44902553",
          "crm_id": "5049549000094765061",
-         "last_sync": "2026-12-11T20:03:55-08:00"
+         "last_sync": "2026-12-12T06:03:34-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -592,7 +592,7 @@
          "units": 4,
          "destiny_section_id": "44308045",
          "crm_id": "5049549000085564010",
-         "last_sync": "2026-12-11T20:03:58-08:00"
+         "last_sync": "2026-12-12T06:03:36-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -758,7 +758,7 @@
          "units": 4,
          "destiny_section_id": "44307631",
          "crm_id": "5049549000085604009",
-         "last_sync": "2026-12-11T20:04:07-08:00"
+         "last_sync": "2026-12-12T06:03:47-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -894,7 +894,7 @@
          "units": 4,
          "destiny_section_id": "44902553",
          "crm_id": "5049549000094765061",
-         "last_sync": "2026-12-11T20:03:55-08:00"
+         "last_sync": "2026-12-12T06:03:34-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -990,7 +990,7 @@
          "units": 4,
          "destiny_section_id": "44308045",
          "crm_id": "5049549000085564010",
-         "last_sync": "2026-12-11T20:03:58-08:00"
+         "last_sync": "2026-12-12T06:03:36-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1241,7 +1241,7 @@
          "units": 4,
          "destiny_section_id": "44307631",
          "crm_id": "5049549000085604009",
-         "last_sync": "2026-12-11T20:04:07-08:00"
+         "last_sync": "2026-12-12T06:03:47-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1313,7 +1313,7 @@
          "units": 4,
          "destiny_section_id": "44308045",
          "crm_id": "5049549000085564010",
-         "last_sync": "2026-12-11T20:03:58-08:00"
+         "last_sync": "2026-12-12T06:03:36-08:00"
         }
        ],
        "hidden_sections": 0,
