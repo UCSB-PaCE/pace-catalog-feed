@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:17:16+00:00",
+ "generated_at": "2026-12-13T19:17:23+00:00",
  "window": {
   "Fall": "Fall 2027",
   "Winter": "Winter 2027",
@@ -4637,13 +4637,13 @@
    "enroll_start": null,
    "enroll_end": "2027-01-13T23:59:00-08:00",
    "capacity": 40,
-   "enrolled": 32,
+   "enrolled": 34,
    "crm_availability": "Available",
-   "seats_left": 8,
+   "seats_left": 6,
    "units": 5,
    "destiny_section_id": "45020813",
    "crm_id": "5049549000098372064",
-   "last_sync": "2026-12-13T08:03:37-08:00",
+   "last_sync": "2026-12-13T10:56:20-08:00",
    "course_number": "ED X365.5B",
    "term": "Winter 2027",
    "course_destiny_id": "43652324"
