@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-14T16:17:23+00:00",
+ "generated_at": "2026-12-14T17:17:23+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -516,7 +516,7 @@
          "units": 4,
          "destiny_section_id": "43566253",
          "crm_id": "5049549000073637013",
-         "last_sync": "2026-12-14T02:04:00-08:00"
+         "last_sync": "2026-12-14T09:11:03-08:00"
         }
        ],
        "hidden_sections": 0,
