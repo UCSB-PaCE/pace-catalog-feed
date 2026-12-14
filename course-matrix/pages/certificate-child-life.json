@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-14T13:17:19+00:00",
+ "generated_at": "2026-12-14T14:17:20+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -190,7 +190,7 @@
          "units": 4,
          "destiny_section_id": "44886113",
          "crm_id": "5049549000094135044",
-         "last_sync": "2026-12-13T20:03:31-08:00"
+         "last_sync": "2026-12-14T06:03:53-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -296,7 +296,7 @@
          "units": 4,
          "destiny_section_id": "43579797",
          "crm_id": "5049549000073828007",
-         "last_sync": "2026-12-13T20:03:37-08:00"
+         "last_sync": "2026-12-14T06:04:01-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1156,7 +1156,7 @@
          "units": 4,
          "destiny_section_id": "44165032",
          "crm_id": "5049549000081560005",
-         "last_sync": "2026-12-13T20:03:40-08:00"
+         "last_sync": "2026-12-14T06:04:04-08:00"
         },
         {
          "code": "052",
