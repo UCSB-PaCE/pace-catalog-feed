@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:17:21+00:00",
+ "generated_at": "2026-12-14T19:17:18+00:00",
  "window": {
   "Fall": "Fall 2027",
   "Winter": "Winter 2027",
@@ -3272,13 +3272,13 @@
    "enroll_start": null,
    "enroll_end": "2026-12-30T23:59:00-08:00",
    "capacity": 150,
-   "enrolled": 2,
+   "enrolled": 3,
    "crm_availability": "Available",
-   "seats_left": 148,
+   "seats_left": 147,
    "units": null,
    "destiny_section_id": "44851425",
    "crm_id": "5049549000093020022",
-   "last_sync": "2026-12-14T09:42:38-08:00",
+   "last_sync": "2026-12-14T10:37:26-08:00",
    "course_number": "XLRN 805.OU",
    "term": "Winter 2027",
    "course_destiny_id": "33364019"
