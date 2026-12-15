@@ -2,7 +2,7 @@
  "page": "certificate-board-certified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-board-certified-behavior-analyst",
  "page_title": "Board Certified Behavior Analyst - BCBA",
- "generated_at": "2026-12-15T19:17:16+00:00",
+ "generated_at": "2026-12-15T20:17:17+00:00",
  "certificate": {
   "code": "CE0029",
   "name": "Applied Behavior Analysis",
@@ -126,7 +126,7 @@
          "units": 5,
          "destiny_section_id": "44163901",
          "crm_id": "5049549000081516005",
-         "last_sync": "2026-12-15T02:04:13-08:00"
+         "last_sync": "2026-12-15T12:03:28-08:00"
         },
         {
          "code": "016",
@@ -402,7 +402,7 @@
          "units": 1,
          "destiny_section_id": "44869065",
          "crm_id": "5049549000093634009",
-         "last_sync": "2026-12-15T04:03:51-08:00"
+         "last_sync": "2026-12-15T12:03:47-08:00"
         },
         {
          "code": "025",
@@ -420,7 +420,7 @@
          "units": 1,
          "destiny_section_id": "44877713",
          "crm_id": "5049549000093917014",
-         "last_sync": "2026-12-15T04:03:52-08:00"
+         "last_sync": "2026-12-15T12:03:48-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -497,7 +497,7 @@
          "units": 1,
          "destiny_section_id": "43579014",
          "crm_id": "5049549000073940012",
-         "last_sync": "2026-12-15T02:04:05-08:00"
+         "last_sync": "2026-12-15T12:03:16-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -526,7 +526,7 @@
          "units": 1,
          "destiny_section_id": "44164216",
          "crm_id": "5049549000081513007",
-         "last_sync": "2026-12-15T02:04:07-08:00"
+         "last_sync": "2026-12-15T12:03:19-08:00"
         },
         {
          "code": "022",
@@ -544,7 +544,7 @@
          "units": 1,
          "destiny_section_id": "44164336",
          "crm_id": "5049549000081570007",
-         "last_sync": "2026-12-15T02:04:15-08:00"
+         "last_sync": "2026-12-15T12:03:30-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -605,7 +605,7 @@
          "units": 5,
          "destiny_section_id": "43579121",
          "crm_id": "5049549000073873018",
-         "last_sync": "2026-12-15T04:03:49-08:00"
+         "last_sync": "2026-12-15T12:03:45-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1062,7 +1062,7 @@
          "units": 0,
          "destiny_section_id": "44906071",
          "crm_id": "5049549000094708097",
-         "last_sync": "2026-12-15T04:03:46-08:00"
+         "last_sync": "2026-12-15T12:03:43-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1195,7 +1195,7 @@
          "units": 0,
          "destiny_section_id": "44906272",
          "crm_id": "5049549000094687086",
-         "last_sync": "2026-12-15T02:04:22-08:00"
+         "last_sync": "2026-12-15T12:03:37-08:00"
         }
        ],
        "hidden_sections": 0,
