@@ -2,7 +2,7 @@
  "page": "certificate-qualified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-qualified-behavior-analyst",
  "page_title": "Qualified Behavior Analyst - QBA",
- "generated_at": "2026-12-15T13:17:14+00:00",
+ "generated_at": "2026-12-15T14:17:20+00:00",
  "certificate": null,
  "issues": [],
  "window": {
@@ -181,7 +181,7 @@
          "units": 5,
          "destiny_section_id": "43567159",
          "crm_id": "5049549000073530017",
-         "last_sync": "2026-12-14T20:37:04-08:00"
+         "last_sync": "2026-12-15T06:04:16-08:00"
         },
         {
          "code": "018",
@@ -199,7 +199,7 @@
          "units": 5,
          "destiny_section_id": "43567252",
          "crm_id": "5049549000073581012",
-         "last_sync": "2026-12-14T20:42:36-08:00"
+         "last_sync": "2026-12-15T06:04:17-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -836,7 +836,7 @@
          "units": 5,
          "destiny_section_id": "44890781",
          "crm_id": "5049549000094137117",
-         "last_sync": "2026-12-14T20:03:52-08:00"
+         "last_sync": "2026-12-15T06:03:53-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -949,7 +949,7 @@
          "units": 0,
          "destiny_section_id": "43568145",
          "crm_id": "5049549000073612013",
-         "last_sync": "2026-12-14T20:04:03-08:00"
+         "last_sync": "2026-12-15T06:04:08-08:00"
         }
        ],
        "hidden_sections": 0,
