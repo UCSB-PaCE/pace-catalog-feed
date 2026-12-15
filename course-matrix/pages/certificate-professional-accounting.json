@@ -2,11 +2,11 @@
  "page": "certificate-professional-accounting",
  "page_url": "https://professional.ucsb.edu/certificate-professional-accounting",
  "page_title": "Professional Accounting",
- "generated_at": "2026-12-15T07:17:16+00:00",
+ "generated_at": "2026-12-15T08:17:17+00:00",
  "certificate": {
   "code": "CE0079",
   "name": "Professional Accounting",
-  "synced": "2026-12-13T12:02:53-08:00",
+  "synced": "2026-12-15T00:03:56-08:00",
   "all": [
    "CE0079"
   ]
@@ -758,7 +758,7 @@
          "units": 4,
          "destiny_section_id": "44307631",
          "crm_id": "5049549000085604009",
-         "last_sync": "2026-12-14T14:03:43-08:00"
+         "last_sync": "2026-12-15T00:03:46-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1241,7 +1241,7 @@
          "units": 4,
          "destiny_section_id": "44307631",
          "crm_id": "5049549000085604009",
-         "last_sync": "2026-12-14T14:03:43-08:00"
+         "last_sync": "2026-12-15T00:03:46-08:00"
         }
        ],
        "hidden_sections": 0,
