@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:17:17+00:00",
+ "generated_at": "2026-12-16T20:17:21+00:00",
  "courses": [
   {
    "code": "ECON X422A",
@@ -1205,6 +1205,15 @@
    "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=44999321",
    "min_units": 0.4,
    "max_units": 0.4,
+   "on_site": false
+  },
+  {
+   "code": "CMPSC X101",
+   "name": "UX Innovation Studio I: Discover",
+   "destiny_course_id": "45170025",
+   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=45170025",
+   "min_units": 4,
+   "max_units": 4,
    "on_site": false
   }
  ]
