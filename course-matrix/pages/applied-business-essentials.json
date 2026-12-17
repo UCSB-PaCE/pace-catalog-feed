@@ -2,7 +2,7 @@
  "page": "applied-business-essentials",
  "page_url": "https://professional.ucsb.edu/degree-plus/applied-business-essentials",
  "page_title": "Applied Business Essentials",
- "generated_at": "2026-12-17T20:17:17+00:00",
+ "generated_at": "2026-12-17T21:17:18+00:00",
  "certificate": {
   "code": "CE0081",
   "name": "Applied Business Essentials",
@@ -361,32 +361,11 @@
        "term": "Fall 2027"
       },
       "Winter": {
-       "state": "open",
-       "label": "Hybrid",
-       "modalities": [
-        "Hybrid"
-       ],
-       "sections": [
-        {
-         "code": "033",
-         "modality": "Hybrid",
-         "instruction_method": "Hybrid",
-         "state": "open",
-         "start": "2027-01-07",
-         "end": "2027-03-18",
-         "enroll_start": null,
-         "enroll_end": "2027-01-13T23:59:00-08:00",
-         "capacity": 24,
-         "enrolled": 2,
-         "crm_availability": "Available",
-         "seats_left": 22,
-         "units": 4,
-         "destiny_section_id": "44148492",
-         "crm_id": "5049549000081136007",
-         "last_sync": "2026-12-17T12:03:26-08:00"
-        }
-       ],
-       "hidden_sections": 0,
+       "state": "not_scheduled",
+       "label": "N/A",
+       "modalities": [],
+       "sections": [],
+       "hidden_sections": 1,
        "term": "Winter 2027"
       },
       "Spring": {
