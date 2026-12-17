@@ -2,7 +2,7 @@
  "page": "international-business-development",
  "page_url": "https://professional.ucsb.edu/international-business-development",
  "page_title": "International Business Development",
- "generated_at": "2026-12-17T19:17:20+00:00",
+ "generated_at": "2026-12-17T20:17:17+00:00",
  "certificate": {
   "code": "CE0066",
   "name": "International Business Development",
@@ -124,7 +124,7 @@
          "units": 4,
          "destiny_section_id": "44148492",
          "crm_id": "5049549000081136007",
-         "last_sync": "2026-12-17T02:04:19-08:00"
+         "last_sync": "2026-12-17T12:03:26-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -153,7 +153,7 @@
          "units": 4,
          "destiny_section_id": "44226302",
          "crm_id": "5049549000083636005",
-         "last_sync": "2026-12-17T04:04:12-08:00"
+         "last_sync": "2026-12-17T12:03:48-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -208,39 +208,18 @@
          "units": 4,
          "destiny_section_id": "44864803",
          "crm_id": "5049549000093203022",
-         "last_sync": "2026-12-17T02:04:05-08:00"
+         "last_sync": "2026-12-17T12:03:10-08:00"
         }
        ],
        "hidden_sections": 0,
        "term": "Fall 2027"
       },
       "Winter": {
-       "state": "open",
-       "label": "Hybrid",
-       "modalities": [
-        "Hybrid"
-       ],
-       "sections": [
-        {
-         "code": "004",
-         "modality": "Hybrid",
-         "instruction_method": "Hybrid",
-         "state": "open",
-         "start": "2027-01-07",
-         "end": "2027-03-18",
-         "enroll_start": null,
-         "enroll_end": "2027-01-13T23:59:00-08:00",
-         "capacity": 24,
-         "enrolled": 0,
-         "crm_availability": "Available",
-         "seats_left": 24,
-         "units": 4,
-         "destiny_section_id": "44148791",
-         "crm_id": "5049549000081103004",
-         "last_sync": "2026-12-17T10:03:44-08:00"
-        }
-       ],
-       "hidden_sections": 0,
+       "state": "not_scheduled",
+       "label": "N/A",
+       "modalities": [],
+       "sections": [],
+       "hidden_sections": 1,
        "term": "Winter 2027"
       },
       "Spring": {
@@ -323,7 +302,7 @@
          "units": 4,
          "destiny_section_id": "44865947",
          "crm_id": "5049549000093194032",
-         "last_sync": "2026-12-17T02:04:04-08:00"
+         "last_sync": "2026-12-17T12:03:08-08:00"
         }
        ],
        "hidden_sections": 0,
