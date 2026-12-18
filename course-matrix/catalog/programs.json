@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:17:20+00:00",
+ "generated_at": "2026-12-18T14:17:18+00:00",
  "programs": [
   {
    "code": "CE0079",
@@ -3334,7 +3334,19 @@
    "name": "UX Innovation Studio",
    "landing_url": null,
    "category": null,
-   "streams": []
+   "streams": [
+    {
+     "name": "Required Courses",
+     "required": 3,
+     "elective": false,
+     "ip_stream": false,
+     "courses": [
+      "CMPSC X101",
+      "CMPSC X102",
+      "CMPSC X103"
+     ]
+    }
+   ]
   }
  ]
 }
