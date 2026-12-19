@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-18T23:17:20+00:00",
+ "generated_at": "2026-12-19T00:17:15+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -172,7 +172,7 @@
          "units": 4,
          "destiny_section_id": "44885656",
          "crm_id": "5049549000094081028",
-         "last_sync": "2026-12-18T08:04:15-08:00"
+         "last_sync": "2026-12-18T16:03:16-08:00"
         },
         {
          "code": "018",
@@ -190,7 +190,7 @@
          "units": 4,
          "destiny_section_id": "44886113",
          "crm_id": "5049549000094135044",
-         "last_sync": "2026-12-18T08:04:21-08:00"
+         "last_sync": "2026-12-18T16:03:20-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -516,7 +516,7 @@
          "units": 4,
          "destiny_section_id": "43566253",
          "crm_id": "5049549000073637013",
-         "last_sync": "2026-12-18T10:03:29-08:00"
+         "last_sync": "2026-12-18T16:03:43-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -777,19 +777,19 @@
          "code": "105",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "open",
+         "state": "waitlist",
          "start": "2027-01-06",
          "end": "2027-03-12",
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 49,
-         "crm_availability": "Available",
-         "seats_left": 1,
+         "enrolled": 50,
+         "crm_availability": "Waitlist",
+         "seats_left": 0,
          "units": 4,
          "destiny_section_id": "43565985",
          "crm_id": "5049549000073552015",
-         "last_sync": "2026-12-18T12:03:53-08:00"
+         "last_sync": "2026-12-18T15:32:01-08:00"
         },
         {
          "code": "108",
@@ -807,17 +807,38 @@
          "units": 4,
          "destiny_section_id": "45101436",
          "crm_id": "5049549000101940080",
-         "last_sync": "2026-12-18T14:03:43-08:00"
+         "last_sync": "2026-12-18T15:20:21-08:00"
         }
        ],
        "hidden_sections": 0,
        "term": "Winter 2027"
       },
       "Spring": {
-       "state": "not_scheduled",
-       "label": "N/A",
-       "modalities": [],
-       "sections": [],
+       "state": "open",
+       "label": "Online (self-paced)",
+       "modalities": [
+        "Online (self-paced)"
+       ],
+       "sections": [
+        {
+         "code": "109",
+         "modality": "Online (self-paced)",
+         "instruction_method": "Online Asynchronous",
+         "state": "open",
+         "start": "2027-03-31",
+         "end": "2027-06-04",
+         "enroll_start": null,
+         "enroll_end": "2027-04-07T23:59:00-07:00",
+         "capacity": 40,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
+         "units": 4,
+         "destiny_section_id": "45218558",
+         "crm_id": "5049549000104415039",
+         "last_sync": "2026-12-18T15:35:10-08:00"
+        }
+       ],
        "hidden_sections": 0,
        "term": "Spring 2027"
       },
@@ -963,7 +984,7 @@
          "units": 4,
          "destiny_section_id": "43566361",
          "crm_id": "5049549000074170007",
-         "last_sync": "2026-12-18T10:03:30-08:00"
+         "last_sync": "2026-12-18T16:03:44-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1119,17 +1140,38 @@
          "units": 4,
          "destiny_section_id": "43566467",
          "crm_id": "5049549000074179007",
-         "last_sync": "2026-12-18T10:04:04-08:00"
+         "last_sync": "2026-12-18T16:04:00-08:00"
         }
        ],
        "hidden_sections": 0,
        "term": "Winter 2027"
       },
       "Spring": {
-       "state": "not_scheduled",
-       "label": "N/A",
-       "modalities": [],
-       "sections": [],
+       "state": "open",
+       "label": "Online (self-paced)",
+       "modalities": [
+        "Online (self-paced)"
+       ],
+       "sections": [
+        {
+         "code": "053",
+         "modality": "Online (self-paced)",
+         "instruction_method": "Online Asynchronous",
+         "state": "open",
+         "start": "2027-03-31",
+         "end": "2027-06-04",
+         "enroll_start": null,
+         "enroll_end": "2027-04-07T23:59:00-07:00",
+         "capacity": 40,
+         "enrolled": 0,
+         "crm_availability": "Available",
+         "seats_left": 40,
+         "units": 4,
+         "destiny_section_id": "45219137",
+         "crm_id": "5049549000104399045",
+         "last_sync": "2026-12-18T15:54:24-08:00"
+        }
+       ],
        "hidden_sections": 0,
        "term": "Spring 2027"
       },
@@ -1156,7 +1198,7 @@
          "units": 4,
          "destiny_section_id": "44165032",
          "crm_id": "5049549000081560005",
-         "last_sync": "2026-12-18T08:04:23-08:00"
+         "last_sync": "2026-12-18T16:03:22-08:00"
         },
         {
          "code": "052",
@@ -1174,7 +1216,7 @@
          "units": 4,
          "destiny_section_id": "44165202",
          "crm_id": "5049549000081572010",
-         "last_sync": "2026-12-18T12:03:48-08:00"
+         "last_sync": "2026-12-18T15:38:32-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1366,7 +1408,7 @@
          "units": 4,
          "destiny_section_id": "44890171",
          "crm_id": "5049549000094084101",
-         "last_sync": "2026-12-18T10:03:47-08:00"
+         "last_sync": "2026-12-18T16:03:51-08:00"
         }
        ],
        "hidden_sections": 0,
