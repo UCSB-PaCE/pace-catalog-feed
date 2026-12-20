@@ -2,7 +2,7 @@
  "page": "certificate-strategic-investments",
  "page_url": "https://professional.ucsb.edu/certificate-strategic-investments",
  "page_title": "Strategic Investments",
- "generated_at": "2026-12-20T21:18:21+00:00",
+ "generated_at": "2026-12-20T22:18:46+00:00",
  "certificate": {
   "code": "CE0030",
   "name": "Strategic Investments",
@@ -102,7 +102,7 @@
          "units": 2,
          "destiny_section_id": "45062480",
          "crm_id": "5049549000100388015",
-         "last_sync": "2026-12-20T10:03:02-08:00"
+         "last_sync": "2026-12-20T14:03:44-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -284,13 +284,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-12T23:59:00-08:00",
          "capacity": 35,
-         "enrolled": 7,
+         "enrolled": 8,
          "crm_availability": "Available",
-         "seats_left": 28,
+         "seats_left": 27,
          "units": 2,
          "destiny_section_id": "45063558",
          "crm_id": "5049549000100587007",
-         "last_sync": "2026-12-20T12:03:34-08:00"
+         "last_sync": "2026-12-20T13:52:38-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -504,13 +504,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-12T23:59:00-08:00",
          "capacity": 35,
-         "enrolled": 7,
+         "enrolled": 8,
          "crm_availability": "Available",
-         "seats_left": 28,
+         "seats_left": 27,
          "units": 2,
          "destiny_section_id": "45063558",
          "crm_id": "5049549000100587007",
-         "last_sync": "2026-12-20T12:03:34-08:00"
+         "last_sync": "2026-12-20T13:52:38-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1034,13 +1034,13 @@
          "enroll_start": null,
          "enroll_end": "2027-02-03T23:59:00-08:00",
          "capacity": 25,
-         "enrolled": 1,
+         "enrolled": 2,
          "crm_availability": "Available",
-         "seats_left": 24,
+         "seats_left": 23,
          "units": 1,
          "destiny_section_id": "45064255",
          "crm_id": "5049549000100607005",
-         "last_sync": "2026-12-20T08:03:43-08:00"
+         "last_sync": "2026-12-20T13:52:40-08:00"
         }
        ],
        "hidden_sections": 0,
