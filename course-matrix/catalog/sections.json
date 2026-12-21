@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:17:18+00:00",
+ "generated_at": "2026-12-21T13:17:18+00:00",
  "window": {
   "Fall": "Fall 2027",
   "Winter": "Winter 2027",
@@ -332,13 +332,13 @@
    "enroll_start": null,
    "enroll_end": "2027-01-13T23:59:00-08:00",
    "capacity": 50,
-   "enrolled": 41,
+   "enrolled": 42,
    "crm_availability": "Available",
-   "seats_left": 9,
+   "seats_left": 8,
    "units": 4,
    "destiny_section_id": "43566253",
    "crm_id": "5049549000073637013",
-   "last_sync": "2026-12-21T02:03:37-08:00",
+   "last_sync": "2026-12-21T05:13:29-08:00",
    "course_number": "ED X370.15",
    "term": "Winter 2027",
    "course_destiny_id": "28876718"
