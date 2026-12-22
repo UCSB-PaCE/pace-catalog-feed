@@ -2,7 +2,7 @@
  "page": "applied-business-essentials",
  "page_url": "https://professional.ucsb.edu/degree-plus/applied-business-essentials",
  "page_title": "Applied Business Essentials",
- "generated_at": "2026-12-22T17:17:21+00:00",
+ "generated_at": "2026-12-22T18:17:21+00:00",
  "certificate": {
   "code": "CE0081",
   "name": "Applied Business Essentials",
@@ -229,7 +229,7 @@
          "units": 4,
          "destiny_section_id": "44161890",
          "crm_id": "5049549000081532005",
-         "last_sync": "2026-12-22T06:03:57-08:00"
+         "last_sync": "2026-12-22T10:03:50-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -258,7 +258,7 @@
          "units": 4,
          "destiny_section_id": "44268182",
          "crm_id": "5049549000084874001",
-         "last_sync": "2026-12-22T04:04:31-08:00"
+         "last_sync": "2026-12-22T10:03:23-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -624,7 +624,7 @@
          "units": 4,
          "destiny_section_id": "44268528",
          "crm_id": "5049549000084874003",
-         "last_sync": "2026-12-22T04:04:19-08:00"
+         "last_sync": "2026-12-22T10:03:08-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -710,7 +710,7 @@
          "units": 4,
          "destiny_section_id": "44173772",
          "crm_id": "5049549000081799007",
-         "last_sync": "2026-12-22T04:04:43-08:00"
+         "last_sync": "2026-12-22T10:03:36-08:00"
         }
        ],
        "hidden_sections": 0,
