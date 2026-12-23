@@ -2,7 +2,7 @@
  "page": "certificate-board-certified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-board-certified-behavior-analyst",
  "page_title": "Board Certified Behavior Analyst - BCBA",
- "generated_at": "2026-12-23T15:17:26+00:00",
+ "generated_at": "2026-12-23T16:17:22+00:00",
  "certificate": {
   "code": "CE0029",
   "name": "Applied Behavior Analysis",
@@ -126,7 +126,7 @@
          "units": 5,
          "destiny_section_id": "44163901",
          "crm_id": "5049549000081516005",
-         "last_sync": "2026-12-23T04:04:14-08:00"
+         "last_sync": "2026-12-23T08:04:23-08:00"
         },
         {
          "code": "016",
@@ -144,7 +144,7 @@
          "units": 5,
          "destiny_section_id": "44163745",
          "crm_id": "5049549000081567006",
-         "last_sync": "2026-12-23T02:04:01-08:00"
+         "last_sync": "2026-12-23T08:03:32-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -234,7 +234,7 @@
          "units": 5,
          "destiny_section_id": "43567252",
          "crm_id": "5049549000073581012",
-         "last_sync": "2026-12-23T02:04:07-08:00"
+         "last_sync": "2026-12-23T08:03:43-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -312,7 +312,7 @@
          "units": 5,
          "destiny_section_id": "43577415",
          "crm_id": "5049549000073838010",
-         "last_sync": "2026-12-23T02:04:20-08:00"
+         "last_sync": "2026-12-23T08:04:00-08:00"
         },
         {
          "code": "016",
@@ -450,7 +450,7 @@
          "units": 1,
          "destiny_section_id": "43567361",
          "crm_id": "5049549000073569029",
-         "last_sync": "2026-12-23T04:04:09-08:00"
+         "last_sync": "2026-12-23T08:04:18-08:00"
         },
         {
          "code": "026",
@@ -468,7 +468,7 @@
          "units": 1,
          "destiny_section_id": "45030175",
          "crm_id": "5049549000098636022",
-         "last_sync": "2026-12-23T02:04:18-08:00"
+         "last_sync": "2026-12-23T08:03:59-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -497,7 +497,7 @@
          "units": 1,
          "destiny_section_id": "43579014",
          "crm_id": "5049549000073940012",
-         "last_sync": "2026-12-23T04:04:07-08:00"
+         "last_sync": "2026-12-23T08:04:17-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -526,7 +526,7 @@
          "units": 1,
          "destiny_section_id": "44164216",
          "crm_id": "5049549000081513007",
-         "last_sync": "2026-12-23T04:04:13-08:00"
+         "last_sync": "2026-12-23T08:04:22-08:00"
         },
         {
          "code": "022",
@@ -544,7 +544,7 @@
          "units": 1,
          "destiny_section_id": "44164336",
          "crm_id": "5049549000081570007",
-         "last_sync": "2026-12-23T04:04:15-08:00"
+         "last_sync": "2026-12-23T08:04:24-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -677,7 +677,7 @@
          "units": 5,
          "destiny_section_id": "44882198",
          "crm_id": "5049549000093891036",
-         "last_sync": "2026-12-23T02:04:04-08:00"
+         "last_sync": "2026-12-23T08:03:38-08:00"
         },
         {
          "code": "017",
@@ -695,7 +695,7 @@
          "units": 5,
          "destiny_section_id": "44881936",
          "crm_id": "5049549000093942028",
-         "last_sync": "2026-12-23T02:04:06-08:00"
+         "last_sync": "2026-12-23T08:03:41-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -784,13 +784,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 44,
+         "enrolled": 45,
          "crm_availability": "Available",
-         "seats_left": 6,
+         "seats_left": 5,
          "units": 5,
          "destiny_section_id": "43653299",
          "crm_id": "5049549000075478013",
-         "last_sync": "2026-12-23T05:49:52-08:00"
+         "last_sync": "2026-12-23T07:30:03-08:00"
         },
         {
          "code": "003",
@@ -802,13 +802,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 41,
+         "enrolled": 40,
          "crm_availability": "Available",
-         "seats_left": 9,
+         "seats_left": 10,
          "units": 5,
          "destiny_section_id": "45020813",
          "crm_id": "5049549000098372064",
-         "last_sync": "2026-12-23T04:04:26-08:00"
+         "last_sync": "2026-12-23T08:13:11-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -870,7 +870,7 @@
          "units": 5,
          "destiny_section_id": "44890448",
          "crm_id": "5049549000094084103",
-         "last_sync": "2026-12-23T02:04:08-08:00"
+         "last_sync": "2026-12-23T08:03:44-08:00"
         },
         {
          "code": "016",
@@ -888,7 +888,7 @@
          "units": 5,
          "destiny_section_id": "44890621",
          "crm_id": "5049549000094089125",
-         "last_sync": "2026-12-23T04:04:11-08:00"
+         "last_sync": "2026-12-23T08:04:20-08:00"
         },
         {
          "code": "017",
@@ -1120,7 +1120,7 @@
          "units": 0,
          "destiny_section_id": "43581523",
          "crm_id": "5049549000073850017",
-         "last_sync": "2026-12-23T02:04:11-08:00"
+         "last_sync": "2026-12-23T08:03:49-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1149,7 +1149,7 @@
          "units": 0,
          "destiny_section_id": "44164483",
          "crm_id": "5049549000081567010",
-         "last_sync": "2026-12-23T02:04:24-08:00"
+         "last_sync": "2026-12-23T08:04:06-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1253,7 +1253,7 @@
          "units": 0,
          "destiny_section_id": "43581644",
          "crm_id": "5049549000073833022",
-         "last_sync": "2026-12-23T02:04:10-08:00"
+         "last_sync": "2026-12-23T08:03:47-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1282,7 +1282,7 @@
          "units": 0,
          "destiny_section_id": "44164580",
          "crm_id": "5049549000081546010",
-         "last_sync": "2026-12-23T02:04:23-08:00"
+         "last_sync": "2026-12-23T08:04:05-08:00"
         }
        ],
        "hidden_sections": 0,
