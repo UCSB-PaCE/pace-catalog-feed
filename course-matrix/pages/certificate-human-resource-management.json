@@ -2,7 +2,7 @@
  "page": "certificate-human-resource-management",
  "page_url": "https://professional.ucsb.edu/certificate-human-resource-management",
  "page_title": "Human Resource Management",
- "generated_at": "2026-12-23T17:17:24+00:00",
+ "generated_at": "2026-12-23T18:17:17+00:00",
  "certificate": {
   "code": "CE0036",
   "name": "Human Resource Management Essentials",
@@ -177,7 +177,7 @@
          "units": 4,
          "destiny_section_id": "44901587",
          "crm_id": "5049549000094710047",
-         "last_sync": "2026-12-23T06:04:00-08:00"
+         "last_sync": "2026-12-23T10:04:11-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -206,7 +206,7 @@
          "units": 4,
          "destiny_section_id": "44150598",
          "crm_id": "5049549000081186005",
-         "last_sync": "2026-12-23T04:04:43-08:00"
+         "last_sync": "2026-12-23T10:03:42-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -371,7 +371,7 @@
          "units": 4,
          "destiny_section_id": "44865466",
          "crm_id": "5049549000093203029",
-         "last_sync": "2026-12-23T04:04:47-08:00"
+         "last_sync": "2026-12-23T10:03:48-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -458,7 +458,7 @@
          "units": 4,
          "destiny_section_id": "44306644",
          "crm_id": "5049549000085612001",
-         "last_sync": "2026-12-23T04:04:32-08:00"
+         "last_sync": "2026-12-23T10:03:25-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -560,7 +560,7 @@
          "units": 4,
          "destiny_section_id": "44894839",
          "crm_id": "5049549000094498062",
-         "last_sync": "2026-12-23T04:04:37-08:00"
+         "last_sync": "2026-12-23T10:03:32-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -647,7 +647,7 @@
          "units": 4,
          "destiny_section_id": "44897336",
          "crm_id": "5049549000094666013",
-         "last_sync": "2026-12-23T04:04:28-08:00"
+         "last_sync": "2026-12-23T10:03:18-08:00"
         }
        ],
        "hidden_sections": 0,
