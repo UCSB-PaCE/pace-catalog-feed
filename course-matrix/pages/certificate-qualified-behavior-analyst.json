@@ -2,7 +2,7 @@
  "page": "certificate-qualified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-qualified-behavior-analyst",
  "page_title": "Qualified Behavior Analyst - QBA",
- "generated_at": "2026-12-23T16:17:22+00:00",
+ "generated_at": "2026-12-23T17:17:24+00:00",
  "certificate": null,
  "issues": [],
  "window": {
@@ -478,13 +478,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 25,
-         "enrolled": 13,
+         "enrolled": 14,
          "crm_availability": "Available",
-         "seats_left": 12,
+         "seats_left": 11,
          "units": 1,
          "destiny_section_id": "43567361",
          "crm_id": "5049549000073569029",
-         "last_sync": "2026-12-23T08:04:18-08:00"
+         "last_sync": "2026-12-23T09:15:41-08:00"
         },
         {
          "code": "026",
