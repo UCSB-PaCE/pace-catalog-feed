@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:17:22+00:00",
+ "generated_at": "2026-12-24T08:17:23+00:00",
  "window": {
   "Fall": "Fall 2027",
   "Winter": "Winter 2027",
@@ -149,7 +149,7 @@
    "units": 4,
    "destiny_section_id": "43565985",
    "crm_id": "5049549000073552015",
-   "last_sync": "2026-12-23T18:03:37-08:00",
+   "last_sync": "2026-12-24T00:03:56-08:00",
    "course_number": "ED X370.2",
    "term": "Winter 2027",
    "course_destiny_id": "24996820"
@@ -191,7 +191,7 @@
    "units": 1,
    "destiny_section_id": "43567361",
    "crm_id": "5049549000073569029",
-   "last_sync": "2026-12-23T20:03:24-08:00",
+   "last_sync": "2026-12-24T00:04:35-08:00",
    "course_number": "ED X309D.5",
    "term": "Winter 2027",
    "course_destiny_id": "35871937"
@@ -212,7 +212,7 @@
    "units": 4,
    "destiny_section_id": "43566107",
    "crm_id": "5049549000073572023",
-   "last_sync": "2026-12-23T20:03:44-08:00",
+   "last_sync": "2026-12-24T00:04:50-08:00",
    "course_number": "ED X370.13",
    "term": "Winter 2027",
    "course_destiny_id": "28459414"
@@ -359,7 +359,7 @@
    "units": 4,
    "destiny_section_id": "43579797",
    "crm_id": "5049549000073828007",
-   "last_sync": "2026-12-23T20:03:21-08:00",
+   "last_sync": "2026-12-24T00:04:32-08:00",
    "course_number": "ED X370.12",
    "term": "Spring 2027",
    "course_destiny_id": "28010698"
@@ -422,7 +422,7 @@
    "units": 5,
    "destiny_section_id": "43577415",
    "crm_id": "5049549000073838010",
-   "last_sync": "2026-12-23T18:03:33-08:00",
+   "last_sync": "2026-12-24T00:03:50-08:00",
    "course_number": "ED X309B.5",
    "term": "Spring 2027",
    "course_destiny_id": "32267279"
@@ -464,7 +464,7 @@
    "units": 5,
    "destiny_section_id": "43576750",
    "crm_id": "5049549000073840018",
-   "last_sync": "2026-12-23T20:03:29-08:00",
+   "last_sync": "2026-12-24T00:04:38-08:00",
    "course_number": "ED X309B.5",
    "term": "Spring 2027",
    "course_destiny_id": "32267279"
@@ -527,7 +527,7 @@
    "units": 4,
    "destiny_section_id": "43580132",
    "crm_id": "5049549000073870019",
-   "last_sync": "2026-12-23T18:03:43-08:00",
+   "last_sync": "2026-12-24T00:04:05-08:00",
    "course_number": "ED X370.4",
    "term": "Spring 2027",
    "course_destiny_id": "26120331"
@@ -548,7 +548,7 @@
    "units": 5,
    "destiny_section_id": "43577572",
    "crm_id": "5049549000073873016",
-   "last_sync": "2026-12-23T18:03:45-08:00",
+   "last_sync": "2026-12-24T00:04:08-08:00",
    "course_number": "ED X309C.5",
    "term": "Spring 2027",
    "course_destiny_id": "32356189"
@@ -632,7 +632,7 @@
    "units": 4,
    "destiny_section_id": "43581404",
    "crm_id": "5049549000073925013",
-   "last_sync": "2026-12-23T18:03:52-08:00",
+   "last_sync": "2026-12-24T00:04:19-08:00",
    "course_number": "ED X370.5",
    "term": "Spring 2027",
    "course_destiny_id": "26120334"
@@ -653,7 +653,7 @@
    "units": 4,
    "destiny_section_id": "43580279",
    "crm_id": "5049549000073927012",
-   "last_sync": "2026-12-23T20:03:30-08:00",
+   "last_sync": "2026-12-24T00:04:39-08:00",
    "course_number": "ED X370.4",
    "term": "Spring 2027",
    "course_destiny_id": "26120331"
@@ -695,7 +695,7 @@
    "units": 1,
    "destiny_section_id": "43579014",
    "crm_id": "5049549000073940012",
-   "last_sync": "2026-12-23T18:03:50-08:00",
+   "last_sync": "2026-12-24T00:04:15-08:00",
    "course_number": "ED X309D.5",
    "term": "Spring 2027",
    "course_destiny_id": "35871937"
@@ -737,7 +737,7 @@
    "units": 4,
    "destiny_section_id": "43566361",
    "crm_id": "5049549000074170007",
-   "last_sync": "2026-12-23T22:04:06-08:00",
+   "last_sync": "2026-12-24T00:12:55-08:00",
    "course_number": "ED X370.21",
    "term": "Winter 2027",
    "course_destiny_id": "32098816"
@@ -758,7 +758,7 @@
    "units": 4,
    "destiny_section_id": "43566467",
    "crm_id": "5049549000074179007",
-   "last_sync": "2026-12-23T20:03:25-08:00",
+   "last_sync": "2026-12-24T00:04:35-08:00",
    "course_number": "ED X370.3",
    "term": "Winter 2027",
    "course_destiny_id": "26120019"
@@ -800,7 +800,7 @@
    "units": 4,
    "destiny_section_id": "43631960",
    "crm_id": "5049549000075212003",
-   "last_sync": "2026-12-23T20:03:33-08:00",
+   "last_sync": "2026-12-24T00:04:41-08:00",
    "course_number": "XLRN 801.CR",
    "term": "Winter 2027",
    "course_destiny_id": "35433569"
@@ -884,7 +884,7 @@
    "units": 5,
    "destiny_section_id": "43681308",
    "crm_id": "5049549000076333001",
-   "last_sync": "2026-12-23T18:03:45-08:00",
+   "last_sync": "2026-12-24T00:04:08-08:00",
    "course_number": "ED X317B",
    "term": "Summer 2027",
    "course_destiny_id": "43681292"
@@ -905,7 +905,7 @@
    "units": 4,
    "destiny_section_id": "44150178",
    "crm_id": "5049549000081117007",
-   "last_sync": "2026-12-23T18:03:49-08:00",
+   "last_sync": "2026-12-24T00:04:14-08:00",
    "course_number": "BUSAD X435",
    "term": "Winter 2027",
    "course_destiny_id": "27403327"
@@ -926,7 +926,7 @@
    "units": 4,
    "destiny_section_id": "44151473",
    "crm_id": "5049549000081123013",
-   "last_sync": "2026-12-23T18:03:53-08:00",
+   "last_sync": "2026-12-24T00:04:21-08:00",
    "course_number": "MGMNT X411",
    "term": "Winter 2027",
    "course_destiny_id": "42692099"
@@ -947,7 +947,7 @@
    "units": 4,
    "destiny_section_id": "44148728",
    "crm_id": "5049549000081136009",
-   "last_sync": "2026-12-23T20:03:41-08:00",
+   "last_sync": "2026-12-24T00:04:48-08:00",
    "course_number": "BUSAD X409.65",
    "term": "Winter 2027",
    "course_destiny_id": "16569939"
@@ -968,7 +968,7 @@
    "units": 4,
    "destiny_section_id": "44150598",
    "crm_id": "5049549000081186005",
-   "last_sync": "2026-12-23T18:03:35-08:00",
+   "last_sync": "2026-12-24T00:03:53-08:00",
    "course_number": "BUSAD X450.33",
    "term": "Winter 2027",
    "course_destiny_id": "25561802"
@@ -1010,7 +1010,7 @@
    "units": 4,
    "destiny_section_id": "44152111",
    "crm_id": "5049549000081202005",
-   "last_sync": "2026-12-23T18:03:54-08:00",
+   "last_sync": "2026-12-24T00:04:23-08:00",
    "course_number": "MGMNT X411.6",
    "term": "Winter 2027",
    "course_destiny_id": "42699811"
@@ -1073,7 +1073,7 @@
    "units": 4,
    "destiny_section_id": "44156917",
    "crm_id": "5049549000081335001",
-   "last_sync": "2026-12-23T18:03:33-08:00",
+   "last_sync": "2026-12-24T00:03:51-08:00",
    "course_number": "MGMNT X440",
    "term": "Winter 2027",
    "course_destiny_id": "41907568"
@@ -1094,7 +1094,7 @@
    "units": 4,
    "destiny_section_id": "44157172",
    "crm_id": "5049549000081340001",
-   "last_sync": "2026-12-23T18:03:33-08:00",
+   "last_sync": "2026-12-24T00:03:51-08:00",
    "course_number": "MGMNT X441",
    "term": "Winter 2027",
    "course_destiny_id": "41908559"
@@ -1115,7 +1115,7 @@
    "units": 4,
    "destiny_section_id": "44157340",
    "crm_id": "5049549000081341003",
-   "last_sync": "2026-12-23T18:03:42-08:00",
+   "last_sync": "2026-12-24T00:04:03-08:00",
    "course_number": "MGMNT X477",
    "term": "Winter 2027",
    "course_destiny_id": "31113414"
@@ -1136,7 +1136,7 @@
    "units": 4,
    "destiny_section_id": "44158236",
    "crm_id": "5049549000081345003",
-   "last_sync": "2026-12-23T18:03:55-08:00",
+   "last_sync": "2026-12-24T00:04:25-08:00",
    "course_number": "ECON X455.1",
    "term": "Winter 2027",
    "course_destiny_id": "23165102"
@@ -1157,7 +1157,7 @@
    "units": 4,
    "destiny_section_id": "44157893",
    "crm_id": "5049549000081355003",
-   "last_sync": "2026-12-23T18:03:40-08:00",
+   "last_sync": "2026-12-24T00:04:01-08:00",
    "course_number": "TMP X451",
    "term": "Winter 2027",
    "course_destiny_id": "31148761"
@@ -1178,7 +1178,7 @@
    "units": 4,
    "destiny_section_id": "44157718",
    "crm_id": "5049549000081361001",
-   "last_sync": "2026-12-23T20:03:36-08:00",
+   "last_sync": "2026-12-24T00:04:43-08:00",
    "course_number": "MGMNT X479",
    "term": "Winter 2027",
    "course_destiny_id": "31148575"
@@ -1241,7 +1241,7 @@
    "units": 1,
    "destiny_section_id": "44164216",
    "crm_id": "5049549000081513007",
-   "last_sync": "2026-12-23T18:03:55-08:00",
+   "last_sync": "2026-12-24T00:04:25-08:00",
    "course_number": "ED X309D.5",
    "term": "Summer 2027",
    "course_destiny_id": "35871937"
@@ -1262,7 +1262,7 @@
    "units": 5,
    "destiny_section_id": "44163901",
    "crm_id": "5049549000081516005",
-   "last_sync": "2026-12-23T18:03:56-08:00",
+   "last_sync": "2026-12-24T00:04:26-08:00",
    "course_number": "ED X301D.5",
    "term": "Summer 2027",
    "course_destiny_id": "32267092"
@@ -1304,7 +1304,7 @@
    "units": 0,
    "destiny_section_id": "44164580",
    "crm_id": "5049549000081546010",
-   "last_sync": "2026-12-23T18:03:41-08:00",
+   "last_sync": "2026-12-24T00:04:02-08:00",
    "course_number": "XLRN 809B",
    "term": "Summer 2027",
    "course_destiny_id": "34919015"
@@ -1325,7 +1325,7 @@
    "units": 3,
    "destiny_section_id": "44163451",
    "crm_id": "5049549000081552006",
-   "last_sync": "2026-12-23T20:03:38-08:00",
+   "last_sync": "2026-12-24T00:04:45-08:00",
    "course_number": "LAW X409",
    "term": "Winter 2027",
    "course_destiny_id": "26721372"
@@ -1388,7 +1388,7 @@
    "units": 4,
    "destiny_section_id": "44165032",
    "crm_id": "5049549000081560005",
-   "last_sync": "2026-12-23T18:03:37-08:00",
+   "last_sync": "2026-12-24T00:03:57-08:00",
    "course_number": "ED X370.3",
    "term": "Summer 2027",
    "course_destiny_id": "26120019"
@@ -1430,7 +1430,7 @@
    "units": 0,
    "destiny_section_id": "44164483",
    "crm_id": "5049549000081567010",
-   "last_sync": "2026-12-23T18:03:42-08:00",
+   "last_sync": "2026-12-24T00:04:04-08:00",
    "course_number": "XLRN 809A",
    "term": "Summer 2027",
    "course_destiny_id": "28945939"
@@ -1451,7 +1451,7 @@
    "units": 1,
    "destiny_section_id": "44164336",
    "crm_id": "5049549000081570007",
-   "last_sync": "2026-12-23T18:03:56-08:00",
+   "last_sync": "2026-12-24T00:04:26-08:00",
    "course_number": "ED X309D.5",
    "term": "Summer 2027",
    "course_destiny_id": "35871937"
@@ -1493,7 +1493,7 @@
    "units": 5,
    "destiny_section_id": "44164675",
    "crm_id": "5049549000081581004",
-   "last_sync": "2026-12-23T18:03:57-08:00",
+   "last_sync": "2026-12-24T00:04:27-08:00",
    "course_number": "ED X315",
    "term": "Summer 2027",
    "course_destiny_id": "33441837"
@@ -1514,7 +1514,7 @@
    "units": 4,
    "destiny_section_id": "44165399",
    "crm_id": "5049549000081586007",
-   "last_sync": "2026-12-23T20:03:15-08:00",
+   "last_sync": "2026-12-24T00:04:28-08:00",
    "course_number": "ED X370.4",
    "term": "Summer 2027",
    "course_destiny_id": "26120331"
@@ -1535,7 +1535,7 @@
    "units": 4,
    "destiny_section_id": "44165632",
    "crm_id": "5049549000081586009",
-   "last_sync": "2026-12-23T20:03:37-08:00",
+   "last_sync": "2026-12-24T00:04:45-08:00",
    "course_number": "ED X370.21",
    "term": "Summer 2027",
    "course_destiny_id": "32098816"
@@ -1661,7 +1661,7 @@
    "units": 3,
    "destiny_section_id": "44170437",
    "crm_id": "5049549000081793009",
-   "last_sync": "2026-12-23T18:03:38-08:00",
+   "last_sync": "2026-12-24T00:03:59-08:00",
    "course_number": "LAW X424",
    "term": "Winter 2027",
    "course_destiny_id": "29745522"
@@ -1682,7 +1682,7 @@
    "units": 4,
    "destiny_section_id": "44173772",
    "crm_id": "5049549000081799007",
-   "last_sync": "2026-12-23T20:03:25-08:00",
+   "last_sync": "2026-12-24T00:04:35-08:00",
    "course_number": "MGMNT X477.1",
    "term": "Winter 2027",
    "course_destiny_id": "33120735"
@@ -1703,7 +1703,7 @@
    "units": 4,
    "destiny_section_id": "44174280",
    "crm_id": "5049549000081953002",
-   "last_sync": "2026-12-23T20:03:38-08:00",
+   "last_sync": "2026-12-24T00:04:46-08:00",
    "course_number": "ECON X422B",
    "term": "Winter 2027",
    "course_destiny_id": "35510163"
@@ -1745,7 +1745,7 @@
    "units": 1,
    "destiny_section_id": "44174781",
    "crm_id": "5049549000081974002",
-   "last_sync": "2026-12-23T20:03:19-08:00",
+   "last_sync": "2026-12-24T00:04:31-08:00",
    "course_number": "LAW X455.9",
    "term": "Winter 2027",
    "course_destiny_id": "31081699"
@@ -1766,7 +1766,7 @@
    "units": 4,
    "destiny_section_id": "44178537",
    "crm_id": "5049549000082214002",
-   "last_sync": "2026-12-23T18:03:38-08:00",
+   "last_sync": "2026-12-24T00:03:59-08:00",
    "course_number": "MGMNT X442",
    "term": "Winter 2027",
    "course_destiny_id": "41908674"
@@ -1829,7 +1829,7 @@
    "units": 4,
    "destiny_section_id": "44226723",
    "crm_id": "5049549000083562005",
-   "last_sync": "2026-12-23T18:03:43-08:00",
+   "last_sync": "2026-12-24T00:04:06-08:00",
    "course_number": "BUSAD X428",
    "term": "Spring 2027",
    "course_destiny_id": "42160025"
@@ -1976,7 +1976,7 @@
    "units": 3,
    "destiny_section_id": "44233035",
    "crm_id": "5049549000083588010",
-   "last_sync": "2026-12-23T20:03:16-08:00",
+   "last_sync": "2026-12-24T00:04:29-08:00",
    "course_number": "LAW X455.4",
    "term": "Spring 2027",
    "course_destiny_id": "16574585"
@@ -2018,7 +2018,7 @@
    "units": 4,
    "destiny_section_id": "44226537",
    "crm_id": "5049549000083608005",
-   "last_sync": "2026-12-23T18:03:43-08:00",
+   "last_sync": "2026-12-24T00:04:06-08:00",
    "course_number": "BUSAD X409.65",
    "term": "Spring 2027",
    "course_destiny_id": "16569939"
@@ -2039,7 +2039,7 @@
    "units": 4,
    "destiny_section_id": "44227379",
    "crm_id": "5049549000083611007",
-   "last_sync": "2026-12-23T18:03:44-08:00",
+   "last_sync": "2026-12-24T00:04:07-08:00",
    "course_number": "BUSAD X450.1",
    "term": "Spring 2027",
    "course_destiny_id": "16570022"
@@ -2060,7 +2060,7 @@
    "units": 4,
    "destiny_section_id": "44227732",
    "crm_id": "5049549000083611009",
-   "last_sync": "2026-12-23T20:03:40-08:00",
+   "last_sync": "2026-12-24T00:04:47-08:00",
    "course_number": "ECON X400",
    "term": "Spring 2027",
    "course_destiny_id": "16571310"
@@ -2207,7 +2207,7 @@
    "units": 4,
    "destiny_section_id": "44226970",
    "crm_id": "5049549000083666005",
-   "last_sync": "2026-12-23T20:03:22-08:00",
+   "last_sync": "2026-12-24T00:04:33-08:00",
    "course_number": "BUSAD X432",
    "term": "Spring 2027",
    "course_destiny_id": "27420581"
@@ -2270,7 +2270,7 @@
    "units": 4,
    "destiny_section_id": "44265297",
    "crm_id": "5049549000084650012",
-   "last_sync": "2026-12-23T18:03:56-08:00",
+   "last_sync": "2026-12-24T00:04:27-08:00",
    "course_number": "MGMNT X441",
    "term": "Spring 2027",
    "course_destiny_id": "41908559"
@@ -2375,7 +2375,7 @@
    "units": 4,
    "destiny_section_id": "44264263",
    "crm_id": "5049549000084763006",
-   "last_sync": "2026-12-23T18:03:40-08:00",
+   "last_sync": "2026-12-24T00:04:01-08:00",
    "course_number": "MGMNT X440",
    "term": "Spring 2027",
    "course_destiny_id": "41907568"
@@ -2417,7 +2417,7 @@
    "units": 4,
    "destiny_section_id": "44260610",
    "crm_id": "5049549000084789001",
-   "last_sync": "2026-12-23T18:03:42-08:00",
+   "last_sync": "2026-12-24T00:04:05-08:00",
    "course_number": "MGMNT X411",
    "term": "Spring 2027",
    "course_destiny_id": "42692099"
@@ -2480,7 +2480,7 @@
    "units": 4,
    "destiny_section_id": "44269318",
    "crm_id": "5049549000084874005",
-   "last_sync": "2026-12-23T20:03:31-08:00",
+   "last_sync": "2026-12-24T00:04:40-08:00",
    "course_number": "MGMNT X482",
    "term": "Spring 2027",
    "course_destiny_id": "34288803"
@@ -2522,7 +2522,7 @@
    "units": 4,
    "destiny_section_id": "44271321",
    "crm_id": "5049549000084891009",
-   "last_sync": "2026-12-23T20:03:39-08:00",
+   "last_sync": "2026-12-24T00:04:46-08:00",
    "course_number": "TMP X454",
    "term": "Spring 2027",
    "course_destiny_id": "33293213"
@@ -2564,7 +2564,7 @@
    "units": 4,
    "destiny_section_id": "44270134",
    "crm_id": "5049549000084963006",
-   "last_sync": "2026-12-23T18:03:44-08:00",
+   "last_sync": "2026-12-24T00:04:08-08:00",
    "course_number": "TMP X450",
    "term": "Spring 2027",
    "course_destiny_id": "31148667"
@@ -2648,7 +2648,7 @@
    "units": 4,
    "destiny_section_id": "44306644",
    "crm_id": "5049549000085612001",
-   "last_sync": "2026-12-23T20:03:40-08:00",
+   "last_sync": "2026-12-24T00:04:47-08:00",
    "course_number": "BUSAD X435",
    "term": "Summer 2027",
    "course_destiny_id": "27403327"
@@ -2669,7 +2669,7 @@
    "units": 4,
    "destiny_section_id": "44306996",
    "crm_id": "5049549000085624005",
-   "last_sync": "2026-12-23T20:03:23-08:00",
+   "last_sync": "2026-12-24T00:04:34-08:00",
    "course_number": "BUSAD X450.40",
    "term": "Summer 2027",
    "course_destiny_id": "16570034"
@@ -2690,7 +2690,7 @@
    "units": 4,
    "destiny_section_id": "44306432",
    "crm_id": "5049549000085665002",
-   "last_sync": "2026-12-23T20:03:41-08:00",
+   "last_sync": "2026-12-24T00:04:48-08:00",
    "course_number": "BUSAD X432",
    "term": "Summer 2027",
    "course_destiny_id": "27420581"
@@ -2732,7 +2732,7 @@
    "units": 3,
    "destiny_section_id": "44311286",
    "crm_id": "5049549000085728002",
-   "last_sync": "2026-12-23T18:03:45-08:00",
+   "last_sync": "2026-12-24T00:04:09-08:00",
    "course_number": "LAW X412",
    "term": "Summer 2027",
    "course_destiny_id": "16574571"
@@ -2837,7 +2837,7 @@
    "units": 3,
    "destiny_section_id": "44312583",
    "crm_id": "5049549000085838003",
-   "last_sync": "2026-12-23T18:03:46-08:00",
+   "last_sync": "2026-12-24T00:04:10-08:00",
    "course_number": "LAW X455.3",
    "term": "Summer 2027",
    "course_destiny_id": "16574584"
@@ -2879,7 +2879,7 @@
    "units": 4,
    "destiny_section_id": "44324835",
    "crm_id": "5049549000085938018",
-   "last_sync": "2026-12-23T20:03:42-08:00",
+   "last_sync": "2026-12-24T00:04:49-08:00",
    "course_number": "MGMNT X440",
    "term": "Summer 2027",
    "course_destiny_id": "41907568"
@@ -2921,7 +2921,7 @@
    "units": 4,
    "destiny_section_id": "44329106",
    "crm_id": "5049549000086081004",
-   "last_sync": "2026-12-23T20:03:44-08:00",
+   "last_sync": "2026-12-24T00:04:52-08:00",
    "course_number": "TMP X451",
    "term": "Summer 2027",
    "course_destiny_id": "31148761"
@@ -2942,7 +2942,7 @@
    "units": 4,
    "destiny_section_id": "44328868",
    "crm_id": "5049549000086146003",
-   "last_sync": "2026-12-23T18:03:46-08:00",
+   "last_sync": "2026-12-24T00:04:10-08:00",
    "course_number": "TMP X450",
    "term": "Summer 2027",
    "course_destiny_id": "31148667"
@@ -2984,7 +2984,7 @@
    "units": 4,
    "destiny_section_id": "44328026",
    "crm_id": "5049549000086195001",
-   "last_sync": "2026-12-23T20:03:45-08:00",
+   "last_sync": "2026-12-24T00:04:52-08:00",
    "course_number": "MGMNT X441",
    "term": "Summer 2027",
    "course_destiny_id": "41908559"
@@ -3026,7 +3026,7 @@
    "units": null,
    "destiny_section_id": "44341289",
    "crm_id": "5049549000086329028",
-   "last_sync": "2026-12-23T18:03:50-08:00",
+   "last_sync": "2026-12-24T00:04:17-08:00",
    "course_number": "XLRN 821.EMT",
    "term": "Summer 2027",
    "course_destiny_id": "40479255"
@@ -3047,7 +3047,7 @@
    "units": null,
    "destiny_section_id": "44342284",
    "crm_id": "5049549000086349016",
-   "last_sync": "2026-12-23T20:03:17-08:00",
+   "last_sync": "2026-12-24T00:04:29-08:00",
    "course_number": "XLRN 821.EMT",
    "term": "Summer 2027",
    "course_destiny_id": "40479255"
@@ -3236,7 +3236,7 @@
    "units": 4,
    "destiny_section_id": "44863765",
    "crm_id": "5049549000093171035",
-   "last_sync": "2026-12-23T20:03:32-08:00",
+   "last_sync": "2026-12-24T00:04:41-08:00",
    "course_number": "BUSAD X409.65",
    "term": "Fall 2027",
    "course_destiny_id": "16569939"
@@ -3341,7 +3341,7 @@
    "units": 4,
    "destiny_section_id": "44863307",
    "crm_id": "5049549000093261012",
-   "last_sync": "2026-12-23T20:03:40-08:00",
+   "last_sync": "2026-12-24T00:04:48-08:00",
    "course_number": "BUSAD X409.11",
    "term": "Fall 2027",
    "course_destiny_id": "24148677"
@@ -3362,7 +3362,7 @@
    "units": 4,
    "destiny_section_id": "44870688",
    "crm_id": "5049549000093613014",
-   "last_sync": "2026-12-23T20:03:19-08:00",
+   "last_sync": "2026-12-24T00:04:31-08:00",
    "course_number": "MGMNT X411",
    "term": "Fall 2027",
    "course_destiny_id": "42692099"
@@ -3383,7 +3383,7 @@
    "units": 4,
    "destiny_section_id": "44870058",
    "crm_id": "5049549000093624021",
-   "last_sync": "2026-12-23T20:03:42-08:00",
+   "last_sync": "2026-12-24T00:04:49-08:00",
    "course_number": "MGMNT X410",
    "term": "Fall 2027",
    "course_destiny_id": "36145630"
@@ -3404,7 +3404,7 @@
    "units": 1,
    "destiny_section_id": "44869065",
    "crm_id": "5049549000093634009",
-   "last_sync": "2026-12-23T20:03:26-08:00",
+   "last_sync": "2026-12-24T00:04:36-08:00",
    "course_number": "ED X309D.5",
    "term": "Fall 2027",
    "course_destiny_id": "35871937"
@@ -3488,7 +3488,7 @@
    "units": 1,
    "destiny_section_id": "44877713",
    "crm_id": "5049549000093917014",
-   "last_sync": "2026-12-23T20:03:28-08:00",
+   "last_sync": "2026-12-24T00:04:38-08:00",
    "course_number": "ED X309D.5",
    "term": "Fall 2027",
    "course_destiny_id": "35871937"
@@ -3509,7 +3509,7 @@
    "units": 4,
    "destiny_section_id": "44877158",
    "crm_id": "5049549000093937016",
-   "last_sync": "2026-12-23T18:03:49-08:00",
+   "last_sync": "2026-12-24T00:04:14-08:00",
    "course_number": "BUSAD X408L",
    "term": "Fall 2027",
    "course_destiny_id": "31249800"
@@ -3530,7 +3530,7 @@
    "units": 2,
    "destiny_section_id": "44880985",
    "crm_id": "5049549000093941031",
-   "last_sync": "2026-12-23T20:03:27-08:00",
+   "last_sync": "2026-12-24T00:04:37-08:00",
    "course_number": "XLRN 870B",
    "term": "Winter 2027",
    "course_destiny_id": "36950020"
@@ -3614,7 +3614,7 @@
    "units": 4,
    "destiny_section_id": "44890171",
    "crm_id": "5049549000094084101",
-   "last_sync": "2026-12-23T18:03:49-08:00",
+   "last_sync": "2026-12-24T00:04:15-08:00",
    "course_number": "ED X370.5",
    "term": "Fall 2027",
    "course_destiny_id": "26120334"
@@ -3656,7 +3656,7 @@
    "units": 5,
    "destiny_section_id": "44890621",
    "crm_id": "5049549000094089125",
-   "last_sync": "2026-12-23T18:03:54-08:00",
+   "last_sync": "2026-12-24T00:04:24-08:00",
    "course_number": "ED X391.5",
    "term": "Fall 2027",
    "course_destiny_id": "32356435"
@@ -3866,7 +3866,7 @@
    "units": 4,
    "destiny_section_id": "44893769",
    "crm_id": "5049549000094516054",
-   "last_sync": "2026-12-23T18:03:30-08:00",
+   "last_sync": "2026-12-24T00:03:47-08:00",
    "course_number": "MGMNT X411.3",
    "term": "Fall 2027",
    "course_destiny_id": "42692359"
@@ -3887,7 +3887,7 @@
    "units": 4,
    "destiny_section_id": "44894305",
    "crm_id": "5049549000094521072",
-   "last_sync": "2026-12-23T18:03:40-08:00",
+   "last_sync": "2026-12-24T00:04:02-08:00",
    "course_number": "MGMNT X441",
    "term": "Fall 2027",
    "course_destiny_id": "41908559"
@@ -3908,7 +3908,7 @@
    "units": 4,
    "destiny_section_id": "44894534",
    "crm_id": "5049549000094577052",
-   "last_sync": "2026-12-23T18:03:41-08:00",
+   "last_sync": "2026-12-24T00:04:03-08:00",
    "course_number": "MGMNT X442",
    "term": "Fall 2027",
    "course_destiny_id": "41908674"
@@ -3929,7 +3929,7 @@
    "units": 4,
    "destiny_section_id": "44897336",
    "crm_id": "5049549000094666013",
-   "last_sync": "2026-12-23T20:03:34-08:00",
+   "last_sync": "2026-12-24T00:04:43-08:00",
    "course_number": "MGMNT X450",
    "term": "Summer 2027",
    "course_destiny_id": "34648348"
@@ -3992,7 +3992,7 @@
    "units": 0,
    "destiny_section_id": "44906272",
    "crm_id": "5049549000094687086",
-   "last_sync": "2026-12-23T20:03:27-08:00",
+   "last_sync": "2026-12-24T00:04:37-08:00",
    "course_number": "XLRN 809B",
    "term": "Fall 2027",
    "course_destiny_id": "34919015"
@@ -4055,7 +4055,7 @@
    "units": 4,
    "destiny_section_id": "44897796",
    "crm_id": "5049549000094697011",
-   "last_sync": "2026-12-23T20:03:36-08:00",
+   "last_sync": "2026-12-24T00:04:44-08:00",
    "course_number": "TMP X454",
    "term": "Summer 2027",
    "course_destiny_id": "33293213"
@@ -4097,7 +4097,7 @@
    "units": 0,
    "destiny_section_id": "44906071",
    "crm_id": "5049549000094708097",
-   "last_sync": "2026-12-23T20:03:28-08:00",
+   "last_sync": "2026-12-24T00:04:38-08:00",
    "course_number": "XLRN 809A",
    "term": "Fall 2027",
    "course_destiny_id": "28945939"
@@ -4181,7 +4181,7 @@
    "units": 4,
    "destiny_section_id": "44905800",
    "crm_id": "5049549000094766070",
-   "last_sync": "2026-12-23T20:03:37-08:00",
+   "last_sync": "2026-12-24T00:04:45-08:00",
    "course_number": "TMP X454",
    "term": "Fall 2027",
    "course_destiny_id": "33293213"
@@ -4223,7 +4223,7 @@
    "units": 4,
    "destiny_section_id": "44906847",
    "crm_id": "5049549000094772088",
-   "last_sync": "2026-12-23T18:03:51-08:00",
+   "last_sync": "2026-12-24T00:04:18-08:00",
    "course_number": "XLRN 870B",
    "term": "Fall 2027",
    "course_destiny_id": "36950020"
@@ -4496,7 +4496,7 @@
    "units": null,
    "destiny_section_id": "44947257",
    "crm_id": "5049549000096375013",
-   "last_sync": "2026-12-23T18:03:31-08:00",
+   "last_sync": "2026-12-24T00:03:48-08:00",
    "course_number": "XLRN 821.EMT",
    "term": "Fall 2027",
    "course_destiny_id": "40479255"
@@ -4517,7 +4517,7 @@
    "units": 4,
    "destiny_section_id": "44963691",
    "crm_id": "5049549000096780027",
-   "last_sync": "2026-12-23T18:03:52-08:00",
+   "last_sync": "2026-12-24T00:04:21-08:00",
    "course_number": "ANTH X402",
    "term": "Winter 2027",
    "course_destiny_id": "44163226"
@@ -4538,7 +4538,7 @@
    "units": 4,
    "destiny_section_id": "44964235",
    "crm_id": "5049549000096791032",
-   "last_sync": "2026-12-23T18:03:53-08:00",
+   "last_sync": "2026-12-24T00:04:23-08:00",
    "course_number": "ANTH X403",
    "term": "Spring 2027",
    "course_destiny_id": "44163257"
@@ -4580,7 +4580,7 @@
    "units": 5,
    "destiny_section_id": "45020813",
    "crm_id": "5049549000098372064",
-   "last_sync": "2026-12-23T20:03:23-08:00",
+   "last_sync": "2026-12-24T00:04:34-08:00",
    "course_number": "ED X365.5B",
    "term": "Winter 2027",
    "course_destiny_id": "43652324"
@@ -4601,7 +4601,7 @@
    "units": 4,
    "destiny_section_id": "45020359",
    "crm_id": "5049549000098403036",
-   "last_sync": "2026-12-23T20:03:45-08:00",
+   "last_sync": "2026-12-24T00:04:53-08:00",
    "course_number": "CMPSC X425.7WD",
    "term": "Winter 2027",
    "course_destiny_id": "41363081"
@@ -4622,7 +4622,7 @@
    "units": 3,
    "destiny_section_id": "45020221",
    "crm_id": "5049549000098458055",
-   "last_sync": "2026-12-23T20:03:29-08:00",
+   "last_sync": "2026-12-24T00:04:39-08:00",
    "course_number": "CMPSC X425.2WD",
    "term": "Winter 2027",
    "course_destiny_id": "41362949"
@@ -4643,7 +4643,7 @@
    "units": 3,
    "destiny_section_id": "45019956",
    "crm_id": "5049549000098466041",
-   "last_sync": "2026-12-23T20:03:30-08:00",
+   "last_sync": "2026-12-24T00:04:40-08:00",
    "course_number": "CMPSC X425.6WD",
    "term": "Winter 2027",
    "course_destiny_id": "41363032"
@@ -4664,7 +4664,7 @@
    "units": 1,
    "destiny_section_id": "45030175",
    "crm_id": "5049549000098636022",
-   "last_sync": "2026-12-23T18:03:35-08:00",
+   "last_sync": "2026-12-24T00:03:55-08:00",
    "course_number": "ED X309D.5",
    "term": "Winter 2027",
    "course_destiny_id": "35871937"
@@ -4748,7 +4748,7 @@
    "units": 1,
    "destiny_section_id": "45064255",
    "crm_id": "5049549000100607005",
-   "last_sync": "2026-12-23T18:03:46-08:00",
+   "last_sync": "2026-12-24T00:04:10-08:00",
    "course_number": "ECON X499.19",
    "term": "Winter 2027",
    "course_destiny_id": "34105208"
@@ -4811,7 +4811,7 @@
    "units": 1.5,
    "destiny_section_id": "45139336",
    "crm_id": "5049549000103141049",
-   "last_sync": "2026-12-23T18:03:43-08:00",
+   "last_sync": "2026-12-24T00:04:07-08:00",
    "course_number": "ED X350C.1",
    "term": "Winter 2027",
    "course_destiny_id": "39101075"
@@ -4895,7 +4895,7 @@
    "units": 4,
    "destiny_section_id": "45219137",
    "crm_id": "5049549000104399045",
-   "last_sync": "2026-12-23T18:03:36-08:00",
+   "last_sync": "2026-12-24T00:03:56-08:00",
    "course_number": "ED X370.3",
    "term": "Spring 2027",
    "course_destiny_id": "26120019"
@@ -4916,7 +4916,7 @@
    "units": 4,
    "destiny_section_id": "45218558",
    "crm_id": "5049549000104415039",
-   "last_sync": "2026-12-23T18:03:37-08:00",
+   "last_sync": "2026-12-24T00:03:58-08:00",
    "course_number": "ED X370.2",
    "term": "Spring 2027",
    "course_destiny_id": "24996820"
