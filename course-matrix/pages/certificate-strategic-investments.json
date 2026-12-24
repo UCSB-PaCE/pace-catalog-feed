@@ -2,11 +2,11 @@
  "page": "certificate-strategic-investments",
  "page_url": "https://professional.ucsb.edu/certificate-strategic-investments",
  "page_title": "Strategic Investments",
- "generated_at": "2026-12-24T01:17:23+00:00",
+ "generated_at": "2026-12-24T02:17:23+00:00",
  "certificate": {
   "code": "CE0030",
   "name": "Strategic Investments",
-  "synced": "2026-12-22T06:03:39-08:00",
+  "synced": "2026-12-23T18:03:08-08:00",
   "all": [
    "CE0030"
   ]
@@ -102,7 +102,7 @@
          "units": 2,
          "destiny_section_id": "45062480",
          "crm_id": "5049549000100388015",
-         "last_sync": "2026-12-23T12:03:52-08:00"
+         "last_sync": "2026-12-23T18:03:28-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -220,7 +220,7 @@
          "units": 1,
          "destiny_section_id": "45062781",
          "crm_id": "5049549000100429019",
-         "last_sync": "2026-12-23T12:03:52-08:00"
+         "last_sync": "2026-12-23T18:03:29-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -424,7 +424,7 @@
          "units": 1,
          "destiny_section_id": "45062781",
          "crm_id": "5049549000100429019",
-         "last_sync": "2026-12-23T12:03:52-08:00"
+         "last_sync": "2026-12-23T18:03:29-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1040,7 +1040,7 @@
          "units": 1,
          "destiny_section_id": "45064255",
          "crm_id": "5049549000100607005",
-         "last_sync": "2026-12-23T14:03:25-08:00"
+         "last_sync": "2026-12-23T18:03:46-08:00"
         }
        ],
        "hidden_sections": 0,
