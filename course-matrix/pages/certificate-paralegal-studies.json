@@ -2,7 +2,7 @@
  "page": "certificate-paralegal-studies",
  "page_url": "https://professional.ucsb.edu/certificate-paralegal-studies",
  "page_title": "Paralegal Studies",
- "generated_at": "2026-12-24T23:17:23+00:00",
+ "generated_at": "2026-12-25T00:17:21+00:00",
  "certificate": {
   "code": "LA00",
   "name": "Paralegal Studies",
@@ -630,7 +630,7 @@
          "units": 1,
          "destiny_section_id": "44174781",
          "crm_id": "5049549000081974002",
-         "last_sync": "2026-12-24T10:03:53-08:00"
+         "last_sync": "2026-12-24T16:03:30-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -839,7 +839,7 @@
          "units": 4,
          "destiny_section_id": "44877158",
          "crm_id": "5049549000093937016",
-         "last_sync": "2026-12-24T10:03:41-08:00"
+         "last_sync": "2026-12-24T16:03:17-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1186,7 +1186,7 @@
          "units": 3,
          "destiny_section_id": "44163451",
          "crm_id": "5049549000081552006",
-         "last_sync": "2026-12-24T12:03:00-08:00"
+         "last_sync": "2026-12-24T16:03:41-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1340,7 +1340,7 @@
          "units": 3,
          "destiny_section_id": "44311286",
          "crm_id": "5049549000085728002",
-         "last_sync": "2026-12-24T10:03:36-08:00"
+         "last_sync": "2026-12-24T16:03:11-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1808,7 +1808,7 @@
          "units": 3,
          "destiny_section_id": "44312583",
          "crm_id": "5049549000085838003",
-         "last_sync": "2026-12-24T10:03:36-08:00"
+         "last_sync": "2026-12-24T16:03:11-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1869,7 +1869,7 @@
          "units": 3,
          "destiny_section_id": "44233035",
          "crm_id": "5049549000083588010",
-         "last_sync": "2026-12-24T10:03:52-08:00"
+         "last_sync": "2026-12-24T16:03:28-08:00"
         }
        ],
        "hidden_sections": 0,
