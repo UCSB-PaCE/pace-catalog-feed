@@ -2,7 +2,7 @@
  "page": "certificate-board-certified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-board-certified-behavior-analyst",
  "page_title": "Board Certified Behavior Analyst - BCBA",
- "generated_at": "2026-12-25T14:17:18+00:00",
+ "generated_at": "2026-12-25T15:17:19+00:00",
  "certificate": {
   "code": "CE0029",
   "name": "Applied Behavior Analysis",
@@ -176,7 +176,7 @@
        "term": "Fall 2027"
       },
       "Winter": {
-       "state": "open",
+       "state": "waitlist",
        "label": "Online (self-paced)",
        "modalities": [
         "Online (self-paced)"
@@ -186,19 +186,19 @@
          "code": "016",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "open",
+         "state": "waitlist",
          "start": "2027-01-06",
          "end": "2027-03-12",
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 48,
-         "crm_availability": "Available",
-         "seats_left": 2,
+         "enrolled": 49,
+         "crm_availability": "Waitlist",
+         "seats_left": 1,
          "units": 5,
          "destiny_section_id": "43566990",
          "crm_id": "5049549000073522023",
-         "last_sync": "2026-12-25T06:04:04-08:00"
+         "last_sync": "2026-12-25T06:19:13-08:00"
         },
         {
          "code": "017",
@@ -784,13 +784,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 45,
+         "enrolled": 46,
          "crm_availability": "Available",
-         "seats_left": 5,
+         "seats_left": 4,
          "units": 5,
          "destiny_section_id": "43653299",
          "crm_id": "5049549000075478013",
-         "last_sync": "2026-12-25T06:03:38-08:00"
+         "last_sync": "2026-12-25T06:19:11-08:00"
         },
         {
          "code": "003",
