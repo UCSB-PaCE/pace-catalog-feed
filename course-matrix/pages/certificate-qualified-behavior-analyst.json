@@ -2,7 +2,7 @@
  "page": "certificate-qualified-behavior-analyst",
  "page_url": "https://professional.ucsb.edu/certificate-qualified-behavior-analyst",
  "page_title": "Qualified Behavior Analyst - QBA",
- "generated_at": "2026-12-26T10:17:21+00:00",
+ "generated_at": "2026-12-26T11:17:23+00:00",
  "certificate": null,
  "issues": [],
  "window": {
@@ -163,7 +163,7 @@
          "units": 5,
          "destiny_section_id": "43566990",
          "crm_id": "5049549000073522023",
-         "last_sync": "2026-12-25T18:32:34-08:00"
+         "last_sync": "2026-12-26T00:04:01-08:00"
         },
         {
          "code": "017",
@@ -181,7 +181,7 @@
          "units": 5,
          "destiny_section_id": "43567159",
          "crm_id": "5049549000073530017",
-         "last_sync": "2026-12-25T18:32:29-08:00"
+         "last_sync": "2026-12-26T00:04:00-08:00"
         },
         {
          "code": "018",
@@ -199,7 +199,7 @@
          "units": 5,
          "destiny_section_id": "43567252",
          "crm_id": "5049549000073581012",
-         "last_sync": "2026-12-25T18:32:32-08:00"
+         "last_sync": "2026-12-26T00:04:01-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -454,7 +454,7 @@
          "units": 1,
          "destiny_section_id": "44877713",
          "crm_id": "5049549000093917014",
-         "last_sync": "2026-12-25T18:03:23-08:00"
+         "last_sync": "2026-12-26T00:03:30-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -648,7 +648,7 @@
          "units": 5,
          "destiny_section_id": "44164105",
          "crm_id": "5049549000081555006",
-         "last_sync": "2026-12-25T18:03:34-08:00"
+         "last_sync": "2026-12-26T00:03:48-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -836,7 +836,7 @@
          "units": 5,
          "destiny_section_id": "44890781",
          "crm_id": "5049549000094137117",
-         "last_sync": "2026-12-25T20:03:18-08:00"
+         "last_sync": "2026-12-26T00:04:10-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -920,7 +920,7 @@
          "units": 0,
          "destiny_section_id": "44906071",
          "crm_id": "5049549000094708097",
-         "last_sync": "2026-12-25T18:03:24-08:00"
+         "last_sync": "2026-12-26T00:03:32-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1053,7 +1053,7 @@
          "units": 0,
          "destiny_section_id": "44906272",
          "crm_id": "5049549000094687086",
-         "last_sync": "2026-12-25T18:03:23-08:00"
+         "last_sync": "2026-12-26T00:03:31-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1082,7 +1082,7 @@
          "units": 0,
          "destiny_section_id": "43568333",
          "crm_id": "5049549000073531015",
-         "last_sync": "2026-12-25T20:03:32-08:00"
+         "last_sync": "2026-12-26T00:04:22-08:00"
         }
        ],
        "hidden_sections": 0,
