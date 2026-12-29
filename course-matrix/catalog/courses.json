@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:17:17+00:00",
+ "generated_at": "2026-12-29T18:17:18+00:00",
  "courses": [
   {
    "code": "ECON X422A",
@@ -873,6 +873,15 @@
    "min_units": 0.5,
    "max_units": 4,
    "on_site": true
+  },
+  {
+   "code": "SOC XSB1",
+   "name": "INTRO TO SOCIOLOGY",
+   "destiny_course_id": "16576941",
+   "url": "https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=16576941",
+   "min_units": 4,
+   "max_units": 5,
+   "on_site": false
   },
   {
    "code": "XLRN 831.02",
