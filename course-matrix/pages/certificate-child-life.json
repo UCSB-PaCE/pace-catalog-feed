@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-29T03:17:22+00:00",
+ "generated_at": "2026-12-29T04:17:19+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -172,7 +172,7 @@
          "units": 4,
          "destiny_section_id": "44885656",
          "crm_id": "5049549000094081028",
-         "last_sync": "2026-12-28T14:04:10-08:00"
+         "last_sync": "2026-12-28T20:03:46-08:00"
         },
         {
          "code": "018",
@@ -190,7 +190,7 @@
          "units": 4,
          "destiny_section_id": "44886113",
          "crm_id": "5049549000094135044",
-         "last_sync": "2026-12-28T16:03:15-08:00"
+         "last_sync": "2026-12-28T20:03:50-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -357,7 +357,7 @@
          "units": 4,
          "destiny_section_id": "43566107",
          "crm_id": "5049549000073572023",
-         "last_sync": "2026-12-28T14:03:46-08:00"
+         "last_sync": "2026-12-28T20:03:21-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -516,7 +516,7 @@
          "units": 4,
          "destiny_section_id": "43566253",
          "crm_id": "5049549000073637013",
-         "last_sync": "2026-12-28T14:03:47-08:00"
+         "last_sync": "2026-12-28T20:03:22-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -749,7 +749,7 @@
        "term": "Fall 2027"
       },
       "Winter": {
-       "state": "open",
+       "state": "waitlist",
        "label": "Online (self-paced)",
        "modalities": [
         "Online (self-paced)"
@@ -771,7 +771,7 @@
          "units": 4,
          "destiny_section_id": "43565815",
          "crm_id": "5049549000073516015",
-         "last_sync": "2026-12-28T14:03:56-08:00"
+         "last_sync": "2026-12-28T20:03:32-08:00"
         },
         {
          "code": "105",
@@ -789,25 +789,25 @@
          "units": 4,
          "destiny_section_id": "43565985",
          "crm_id": "5049549000073552015",
-         "last_sync": "2026-12-28T16:03:20-08:00"
+         "last_sync": "2026-12-28T20:03:52-08:00"
         },
         {
          "code": "108",
          "modality": "Online (self-paced)",
          "instruction_method": "Online Asynchronous",
-         "state": "open",
+         "state": "waitlist",
          "start": "2027-01-06",
          "end": "2027-03-12",
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 49,
-         "crm_availability": "Available",
-         "seats_left": 1,
+         "enrolled": 50,
+         "crm_availability": "Waitlist",
+         "seats_left": 0,
          "units": 4,
          "destiny_section_id": "45101436",
          "crm_id": "5049549000101940080",
-         "last_sync": "2026-12-28T16:44:07-08:00"
+         "last_sync": "2026-12-28T20:06:07-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -836,7 +836,7 @@
          "units": 4,
          "destiny_section_id": "45218558",
          "crm_id": "5049549000104415039",
-         "last_sync": "2026-12-28T16:03:36-08:00"
+         "last_sync": "2026-12-28T20:04:06-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1021,7 +1021,7 @@
          "units": 4,
          "destiny_section_id": "44165632",
          "crm_id": "5049549000081586009",
-         "last_sync": "2026-12-28T16:03:36-08:00"
+         "last_sync": "2026-12-28T20:04:05-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1116,13 +1116,13 @@
          "enroll_start": null,
          "enroll_end": "2027-01-13T23:59:00-08:00",
          "capacity": 50,
-         "enrolled": 46,
+         "enrolled": 47,
          "crm_availability": "Available",
-         "seats_left": 4,
+         "seats_left": 3,
          "units": 4,
          "destiny_section_id": "43566587",
          "crm_id": "5049549000073575017",
-         "last_sync": "2026-12-28T18:27:10-08:00"
+         "last_sync": "2026-12-28T20:06:10-08:00"
         },
         {
          "code": "049",
@@ -1169,7 +1169,7 @@
          "units": 4,
          "destiny_section_id": "45219137",
          "crm_id": "5049549000104399045",
-         "last_sync": "2026-12-28T16:03:32-08:00"
+         "last_sync": "2026-12-28T20:04:01-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1198,7 +1198,7 @@
          "units": 4,
          "destiny_section_id": "44165032",
          "crm_id": "5049549000081560005",
-         "last_sync": "2026-12-28T16:03:26-08:00"
+         "last_sync": "2026-12-28T20:03:57-08:00"
         },
         {
          "code": "052",
@@ -1216,7 +1216,7 @@
          "units": 4,
          "destiny_section_id": "44165202",
          "crm_id": "5049549000081572010",
-         "last_sync": "2026-12-28T14:03:57-08:00"
+         "last_sync": "2026-12-28T20:03:34-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1445,7 +1445,7 @@
          "units": 4,
          "destiny_section_id": "43581404",
          "crm_id": "5049549000073925013",
-         "last_sync": "2026-12-28T16:03:38-08:00"
+         "last_sync": "2026-12-28T20:04:07-08:00"
         }
        ],
        "hidden_sections": 0,
