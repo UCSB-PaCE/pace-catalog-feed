@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:17:18+00:00",
+ "generated_at": "2026-12-29T03:17:22+00:00",
  "window": {
   "Fall": "Fall 2027",
   "Winter": "Winter 2027",
@@ -227,13 +227,13 @@
    "enroll_start": null,
    "enroll_end": "2027-01-13T23:59:00-08:00",
    "capacity": 50,
-   "enrolled": 45,
+   "enrolled": 46,
    "crm_availability": "Available",
-   "seats_left": 5,
+   "seats_left": 4,
    "units": 4,
    "destiny_section_id": "43566587",
    "crm_id": "5049549000073575017",
-   "last_sync": "2026-12-28T16:03:30-08:00",
+   "last_sync": "2026-12-28T18:27:10-08:00",
    "course_number": "ED X370.3",
    "term": "Winter 2027",
    "course_destiny_id": "26120019"
