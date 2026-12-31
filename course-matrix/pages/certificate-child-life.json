@@ -2,7 +2,7 @@
  "page": "certificate-child-life",
  "page_url": "https://professional.ucsb.edu/certificate-child-life",
  "page_title": "Child Life",
- "generated_at": "2026-12-31T15:17:20+00:00",
+ "generated_at": "2026-12-31T16:17:18+00:00",
  "certificate": {
   "code": "CE0006",
   "name": "Child Life",
@@ -259,7 +259,7 @@
          "units": 4,
          "destiny_section_id": "44888249",
          "crm_id": "5049549000094151056",
-         "last_sync": "2026-12-31T02:04:05-08:00"
+         "last_sync": "2026-12-31T08:03:44-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -357,7 +357,7 @@
          "units": 4,
          "destiny_section_id": "43566107",
          "crm_id": "5049549000073572023",
-         "last_sync": "2026-12-31T02:21:37-08:00"
+         "last_sync": "2026-12-31T08:04:05-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -418,7 +418,7 @@
          "units": 4,
          "destiny_section_id": "44888313",
          "crm_id": "5049549000094082069",
-         "last_sync": "2026-12-31T02:04:02-08:00"
+         "last_sync": "2026-12-31T08:03:41-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -673,7 +673,7 @@
          "units": 4,
          "destiny_section_id": "44888476",
          "crm_id": "5049549000094149051",
-         "last_sync": "2026-12-31T02:04:03-08:00"
+         "last_sync": "2026-12-31T08:03:43-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -789,7 +789,7 @@
          "units": 4,
          "destiny_section_id": "43565985",
          "crm_id": "5049549000073552015",
-         "last_sync": "2026-12-31T04:04:05-08:00"
+         "last_sync": "2026-12-31T08:04:11-08:00"
         },
         {
          "code": "108",
@@ -807,7 +807,7 @@
          "units": 4,
          "destiny_section_id": "45101436",
          "crm_id": "5049549000101940080",
-         "last_sync": "2026-12-31T04:04:07-08:00"
+         "last_sync": "2026-12-31T08:04:12-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -865,7 +865,7 @@
          "units": 4,
          "destiny_section_id": "44164806",
          "crm_id": "5049549000081559009",
-         "last_sync": "2026-12-31T02:04:19-08:00"
+         "last_sync": "2026-12-31T08:04:04-08:00"
         },
         {
          "code": "107",
@@ -984,7 +984,7 @@
          "units": 4,
          "destiny_section_id": "43566361",
          "crm_id": "5049549000074170007",
-         "last_sync": "2026-12-31T02:04:10-08:00"
+         "last_sync": "2026-12-31T08:03:51-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1122,7 +1122,7 @@
          "units": 4,
          "destiny_section_id": "43566587",
          "crm_id": "5049549000073575017",
-         "last_sync": "2026-12-31T04:04:04-08:00"
+         "last_sync": "2026-12-31T08:04:10-08:00"
         },
         {
          "code": "049",
@@ -1140,7 +1140,7 @@
          "units": 4,
          "destiny_section_id": "43566467",
          "crm_id": "5049549000074179007",
-         "last_sync": "2026-12-31T04:04:06-08:00"
+         "last_sync": "2026-12-31T08:04:12-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1261,7 +1261,7 @@
          "units": 4,
          "destiny_section_id": "44888871",
          "crm_id": "5049549000094090044",
-         "last_sync": "2026-12-31T02:04:03-08:00"
+         "last_sync": "2026-12-31T08:03:42-08:00"
         },
         {
          "code": "066",
@@ -1279,7 +1279,7 @@
          "units": 4,
          "destiny_section_id": "44888638",
          "crm_id": "5049549000094172066",
-         "last_sync": "2026-12-31T02:04:05-08:00"
+         "last_sync": "2026-12-31T08:03:45-08:00"
         }
        ],
        "hidden_sections": 0,
@@ -1316,7 +1316,7 @@
          "units": 4,
          "destiny_section_id": "43580132",
          "crm_id": "5049549000073870019",
-         "last_sync": "2026-12-31T02:03:58-08:00"
+         "last_sync": "2026-12-31T08:03:32-08:00"
         },
         {
          "code": "061",
